@@ -8,16 +8,6 @@
 
 namespace Kanae {
 
-// Debug callback function for Vulkan
-VKAPI_ATTR VkBool32 VKAPI_CALL debugCallback(
-    VkDebugUtilsMessageSeverityFlagBitsEXT messageSeverity,
-    VkDebugUtilsMessageTypeFlagsEXT messageType,
-    const VkDebugUtilsMessengerCallbackDataEXT* pCallbackData,
-    void* pUserData) {
-    std::cerr << "[Vulkan Validation] " << pCallbackData->pMessage << std::endl;
-    return VK_FALSE;
-}
-
 void VulkanContext::initialize(const std::string& windowTitle) {
     // Initialize GLFW
     if (!glfwInit()) {
@@ -48,6 +38,18 @@ void VulkanContext::initialize(const std::string& windowTitle) {
     uint32_t glfwExtensionCount = 0;
     const char** glfwExtensions = glfwGetRequiredInstanceExtensions(&glfwExtensionCount);
     std::vector<const char*> extensions(glfwExtensions, glfwExtensions + glfwExtensionCount);
+    
+    std::cout << "[Vulkan] GLFW requested " << glfwExtensionCount << " instance extensions:" << std::endl;
+    for (uint32_t i = 0; i < glfwExtensionCount; i++) {
+        std::cout << "  - " << glfwExtensions[i] << std::endl;
+    }
+    
+    // On macOS, if GLFW doesn't provide extensions, add them manually
+    if (glfwExtensionCount == 0) {
+        std::cout << "[Vulkan] GLFW provided no extensions, adding macOS surface extensions manually..." << std::endl;
+        extensions.push_back(VK_KHR_SURFACE_EXTENSION_NAME);
+        extensions.push_back("VK_MVK_macos_surface"); // MoltenVK extension for macOS
+    }
 
     // Query available instance layers
     uint32_t layerCount = 0;
@@ -78,19 +80,26 @@ void VulkanContext::initialize(const std::string& windowTitle) {
     std::vector<VkExtensionProperties> availableExts(extCount);
     vkEnumerateInstanceExtensionProperties(nullptr, &extCount, availableExts.data());
 
-    // Only enable portability extension if present
-    bool portabilityFound = false;
+    // Check for MoltenVK portability extensions (required on macOS)
+    bool portabilityEnumerationFound = false;
+    bool getPhysicalDeviceProperties2Found = false;
+    
     for (const auto& ext : availableExts) {
         if (strcmp(ext.extensionName, "VK_KHR_portability_enumeration") == 0) {
-            portabilityFound = true;
-            break;
+            portabilityEnumerationFound = true;
+        }
+        if (strcmp(ext.extensionName, "VK_KHR_get_physical_device_properties2") == 0) {
+            getPhysicalDeviceProperties2Found = true;
         }
     }
-    if (portabilityFound) {
+    
+    if (portabilityEnumerationFound) {
         extensions.push_back("VK_KHR_portability_enumeration");
         createInfo.flags |= VK_INSTANCE_CREATE_ENUMERATE_PORTABILITY_BIT_KHR;
-    } else {
-        std::cerr << "[Vulkan] Portability extension not found, continuing without it." << std::endl;
+    }
+    
+    if (getPhysicalDeviceProperties2Found) {
+        extensions.push_back("VK_KHR_get_physical_device_properties2");
     }
 
     // Only enable debug utils if present
@@ -108,35 +117,42 @@ void VulkanContext::initialize(const std::string& windowTitle) {
     createInfo.enabledExtensionCount = static_cast<uint32_t>(extensions.size());
     createInfo.ppEnabledExtensionNames = extensions.data();
 
-    // Debug messenger create info
-    VkDebugUtilsMessengerCreateInfoEXT debugCreateInfo{};
-    debugCreateInfo.sType = VK_STRUCTURE_TYPE_DEBUG_UTILS_MESSENGER_CREATE_INFO_EXT;
-    debugCreateInfo.messageSeverity = VK_DEBUG_UTILS_MESSAGE_SEVERITY_WARNING_BIT_EXT |
-                                      VK_DEBUG_UTILS_MESSAGE_SEVERITY_ERROR_BIT_EXT;
-    debugCreateInfo.messageType = VK_DEBUG_UTILS_MESSAGE_TYPE_GENERAL_BIT_EXT |
-                                  VK_DEBUG_UTILS_MESSAGE_TYPE_VALIDATION_BIT_EXT |
-                                  VK_DEBUG_UTILS_MESSAGE_TYPE_PERFORMANCE_BIT_EXT;
-    debugCreateInfo.pfnUserCallback = debugCallback;
-    debugCreateInfo.pUserData = nullptr;
-    createInfo.pNext = &debugCreateInfo;
+    std::cout << "[Vulkan] Creating instance with " << extensions.size() << " extensions:" << std::endl;
+    for (const auto& ext : extensions) {
+        std::cout << "  - " << ext << std::endl;
+    }
 
     if (vkCreateInstance(&createInfo, nullptr, &instance) != VK_SUCCESS) {
         throw std::runtime_error("Failed to create Vulkan instance");
     }
 
-    // Create debug messenger
-    auto func = (PFN_vkCreateDebugUtilsMessengerEXT)vkGetInstanceProcAddr(instance, "vkCreateDebugUtilsMessengerEXT");
-    if (func) {
-        VkDebugUtilsMessengerEXT debugMessenger;
-        if (func(instance, &debugCreateInfo, nullptr, &debugMessenger) != VK_SUCCESS) {
-            std::cerr << "Failed to set up Vulkan debug messenger!" << std::endl;
-        }
-    }
+    std::cout << "[Vulkan] Instance created successfully: " << instance << std::endl;
 
     // Create surface
-    if (glfwCreateWindowSurface(instance, window, nullptr, &surface) != VK_SUCCESS) {
+    std::cout << "[Vulkan] Creating surface..." << std::endl;
+    
+    // Ensure GLFW was built with Vulkan support
+    if (!glfwVulkanSupported()) {
+        std::cout << "[Vulkan] Warning: glfwVulkanSupported() returned false, but attempting surface creation anyway..." << std::endl;
+        // On macOS, this sometimes returns false even when Vulkan is available
+        // throw std::runtime_error("GLFW was not built with Vulkan support");
+    }
+    
+    VkResult surfaceResult = glfwCreateWindowSurface(instance, window, nullptr, &surface);
+    if (surfaceResult != VK_SUCCESS) {
+        std::cerr << "[Vulkan] Surface creation failed with result: " << surfaceResult;
+        switch(surfaceResult) {
+            case VK_ERROR_OUT_OF_HOST_MEMORY: std::cerr << " (VK_ERROR_OUT_OF_HOST_MEMORY)"; break;
+            case VK_ERROR_OUT_OF_DEVICE_MEMORY: std::cerr << " (VK_ERROR_OUT_OF_DEVICE_MEMORY)"; break;
+            case VK_ERROR_INITIALIZATION_FAILED: std::cerr << " (VK_ERROR_INITIALIZATION_FAILED)"; break;
+            case VK_ERROR_LAYER_NOT_PRESENT: std::cerr << " (VK_ERROR_LAYER_NOT_PRESENT)"; break;
+            case VK_ERROR_EXTENSION_NOT_PRESENT: std::cerr << " (VK_ERROR_EXTENSION_NOT_PRESENT)"; break;
+            default: std::cerr << " (Unknown error)"; break;
+        }
+        std::cerr << std::endl;
         throw std::runtime_error("Failed to create window surface");
     }
+    std::cout << "[Vulkan] Surface created successfully: " << surface << std::endl;
 
     // Select physical device
     uint32_t deviceCount = 0;
@@ -149,18 +165,27 @@ void VulkanContext::initialize(const std::string& windowTitle) {
     vkEnumeratePhysicalDevices(instance, &deviceCount, devices.data());
     physicalDevice = devices[0]; // Just take the first device for now
 
-    // Find queue family
+    // Find queue family that supports both graphics and presentation
     uint32_t queueFamilyCount = 0;
     vkGetPhysicalDeviceQueueFamilyProperties(physicalDevice, &queueFamilyCount, nullptr);
     std::vector<VkQueueFamilyProperties> queueFamilies(queueFamilyCount);
     vkGetPhysicalDeviceQueueFamilyProperties(physicalDevice, &queueFamilyCount, queueFamilies.data());
 
-    graphicsQueueFamily = 0; // Just use the first queue family for now
+    graphicsQueueFamily = UINT32_MAX;
     for (uint32_t i = 0; i < queueFamilyCount; i++) {
         if (queueFamilies[i].queueFlags & VK_QUEUE_GRAPHICS_BIT) {
-            graphicsQueueFamily = i;
-            break;
+            VkBool32 presentSupport = false;
+            vkGetPhysicalDeviceSurfaceSupportKHR(physicalDevice, i, surface, &presentSupport);
+            
+            if (presentSupport) {
+                graphicsQueueFamily = i;
+                break;
+            }
         }
+    }
+    
+    if (graphicsQueueFamily == UINT32_MAX) {
+        throw std::runtime_error("Failed to find a queue family that supports both graphics and presentation!");
     }
 
     // Create logical device
@@ -173,12 +198,32 @@ void VulkanContext::initialize(const std::string& windowTitle) {
 
     VkPhysicalDeviceFeatures deviceFeatures{};
 
+    // Check for available device extensions
+    uint32_t deviceExtensionCount = 0;
+    vkEnumerateDeviceExtensionProperties(physicalDevice, nullptr, &deviceExtensionCount, nullptr);
+    std::vector<VkExtensionProperties> availableDeviceExts(deviceExtensionCount);
+    vkEnumerateDeviceExtensionProperties(physicalDevice, nullptr, &deviceExtensionCount, availableDeviceExts.data());
+
+    // Device extensions
+    std::vector<const char*> deviceExtensions = {
+        VK_KHR_SWAPCHAIN_EXTENSION_NAME
+    };
+    
+    // Add MoltenVK portability subset if available (required on macOS)
+    for (const auto& ext : availableDeviceExts) {
+        if (strcmp(ext.extensionName, "VK_KHR_portability_subset") == 0) {
+            deviceExtensions.push_back("VK_KHR_portability_subset");
+            break;
+        }
+    }
+
     VkDeviceCreateInfo deviceCreateInfo{};
     deviceCreateInfo.sType = VK_STRUCTURE_TYPE_DEVICE_CREATE_INFO;
     deviceCreateInfo.pQueueCreateInfos = &queueCreateInfo;
     deviceCreateInfo.queueCreateInfoCount = 1;
     deviceCreateInfo.pEnabledFeatures = &deviceFeatures;
-    deviceCreateInfo.enabledExtensionCount = 0;
+    deviceCreateInfo.enabledExtensionCount = static_cast<uint32_t>(deviceExtensions.size());
+    deviceCreateInfo.ppEnabledExtensionNames = deviceExtensions.data();
     deviceCreateInfo.enabledLayerCount = 0;
 
     if (vkCreateDevice(physicalDevice, &deviceCreateInfo, nullptr, &device) != VK_SUCCESS) {
@@ -330,17 +375,28 @@ void VulkanContext::endFrame() {
 }
 
 void VulkanContext::createSwapchain() {
+    // Clean up old swapchain first
+    if (swapchain != VK_NULL_HANDLE) {
+        cleanupSwapchain();
+    }
+
     VkSurfaceCapabilitiesKHR capabilities;
     vkGetPhysicalDeviceSurfaceCapabilitiesKHR(physicalDevice, surface, &capabilities);
 
     uint32_t formatCount;
     vkGetPhysicalDeviceSurfaceFormatsKHR(physicalDevice, surface, &formatCount, nullptr);
+    if (formatCount == 0) {
+        throw std::runtime_error("No surface formats available!");
+    }
 
     std::vector<VkSurfaceFormatKHR> formats(formatCount);
     vkGetPhysicalDeviceSurfaceFormatsKHR(physicalDevice, surface, &formatCount, formats.data());
 
     uint32_t presentModeCount;
     vkGetPhysicalDeviceSurfacePresentModesKHR(physicalDevice, surface, &presentModeCount, nullptr);
+    if (presentModeCount == 0) {
+        throw std::runtime_error("No present modes available!");
+    }
 
     std::vector<VkPresentModeKHR> presentModes(presentModeCount);
     vkGetPhysicalDeviceSurfacePresentModesKHR(physicalDevice, surface, &presentModeCount, presentModes.data());
@@ -577,6 +633,39 @@ void VulkanContext::createDescriptorPool() {
     if (vkCreateDescriptorPool(device, &poolInfo, nullptr, &descriptorPool) != VK_SUCCESS) {
         throw std::runtime_error("Failed to create descriptor pool!");
     }
+}
+
+VkCommandBuffer VulkanContext::beginSingleTimeCommands() {
+    VkCommandBufferAllocateInfo allocInfo{};
+    allocInfo.sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_ALLOCATE_INFO;
+    allocInfo.level = VK_COMMAND_BUFFER_LEVEL_PRIMARY;
+    allocInfo.commandPool = commandPool;
+    allocInfo.commandBufferCount = 1;
+    
+    VkCommandBuffer commandBuffer;
+    vkAllocateCommandBuffers(device, &allocInfo, &commandBuffer);
+    
+    VkCommandBufferBeginInfo beginInfo{};
+    beginInfo.sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_BEGIN_INFO;
+    beginInfo.flags = VK_COMMAND_BUFFER_USAGE_ONE_TIME_SUBMIT_BIT;
+    
+    vkBeginCommandBuffer(commandBuffer, &beginInfo);
+    
+    return commandBuffer;
+}
+
+void VulkanContext::endSingleTimeCommands(VkCommandBuffer commandBuffer) {
+    vkEndCommandBuffer(commandBuffer);
+    
+    VkSubmitInfo submitInfo{};
+    submitInfo.sType = VK_STRUCTURE_TYPE_SUBMIT_INFO;
+    submitInfo.commandBufferCount = 1;
+    submitInfo.pCommandBuffers = &commandBuffer;
+    
+    vkQueueSubmit(graphicsQueue, 1, &submitInfo, VK_NULL_HANDLE);
+    vkQueueWaitIdle(graphicsQueue);
+    
+    vkFreeCommandBuffers(device, commandPool, 1, &commandBuffer);
 }
 
 } // namespace Kanae 

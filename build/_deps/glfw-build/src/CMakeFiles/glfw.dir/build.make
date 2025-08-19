@@ -128,10 +128,24 @@ _deps/glfw-build/src/CMakeFiles/glfw.dir/monitor.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/monitor.c.s"
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/monitor.c -o CMakeFiles/glfw.dir/monitor.c.s
 
+_deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.o: _deps/glfw-src/src/platform.c
+_deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.o -MF CMakeFiles/glfw.dir/platform.c.o.d -o CMakeFiles/glfw.dir/platform.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/platform.c
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/platform.c.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/platform.c > CMakeFiles/glfw.dir/platform.c.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/platform.c.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/platform.c -o CMakeFiles/glfw.dir/platform.c.s
+
 _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
 _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.o: _deps/glfw-src/src/vulkan.c
 _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.o"
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.o -MF CMakeFiles/glfw.dir/vulkan.c.o.d -o CMakeFiles/glfw.dir/vulkan.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/vulkan.c
 
 _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.i: cmake_force
@@ -145,7 +159,7 @@ _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.s: cmake_force
 _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
 _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.o: _deps/glfw-src/src/window.c
 _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.o"
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.o -MF CMakeFiles/glfw.dir/window.c.o.d -o CMakeFiles/glfw.dir/window.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/window.c
 
 _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.i: cmake_force
@@ -156,108 +170,10 @@ _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/window.c.s"
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/window.c -o CMakeFiles/glfw.dir/window.c.s
 
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o: _deps/glfw-src/src/cocoa_init.m
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o -MF CMakeFiles/glfw.dir/cocoa_init.m.o.d -o CMakeFiles/glfw.dir/cocoa_init.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_init.m
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_init.m.i"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_init.m > CMakeFiles/glfw.dir/cocoa_init.m.i
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_init.m.s"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_init.m -o CMakeFiles/glfw.dir/cocoa_init.m.s
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o: _deps/glfw-src/src/cocoa_joystick.m
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o -MF CMakeFiles/glfw.dir/cocoa_joystick.m.o.d -o CMakeFiles/glfw.dir/cocoa_joystick.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_joystick.m
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_joystick.m.i"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_joystick.m > CMakeFiles/glfw.dir/cocoa_joystick.m.i
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_joystick.m.s"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_joystick.m -o CMakeFiles/glfw.dir/cocoa_joystick.m.s
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o: _deps/glfw-src/src/cocoa_monitor.m
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o -MF CMakeFiles/glfw.dir/cocoa_monitor.m.o.d -o CMakeFiles/glfw.dir/cocoa_monitor.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_monitor.m
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_monitor.m.i"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_monitor.m > CMakeFiles/glfw.dir/cocoa_monitor.m.i
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_monitor.m.s"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_monitor.m -o CMakeFiles/glfw.dir/cocoa_monitor.m.s
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o: _deps/glfw-src/src/cocoa_window.m
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o -MF CMakeFiles/glfw.dir/cocoa_window.m.o.d -o CMakeFiles/glfw.dir/cocoa_window.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_window.m
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_window.m.i"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_window.m > CMakeFiles/glfw.dir/cocoa_window.m.i
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_window.m.s"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_window.m -o CMakeFiles/glfw.dir/cocoa_window.m.s
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o: _deps/glfw-src/src/cocoa_time.c
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o -MF CMakeFiles/glfw.dir/cocoa_time.c.o.d -o CMakeFiles/glfw.dir/cocoa_time.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_time.c
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_time.c.i"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_time.c > CMakeFiles/glfw.dir/cocoa_time.c.i
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_time.c.s"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_time.c -o CMakeFiles/glfw.dir/cocoa_time.c.s
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
-_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o: _deps/glfw-src/src/posix_thread.c
-_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o -MF CMakeFiles/glfw.dir/posix_thread.c.o.d -o CMakeFiles/glfw.dir/posix_thread.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_thread.c
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/posix_thread.c.i"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_thread.c > CMakeFiles/glfw.dir/posix_thread.c.i
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/posix_thread.c.s"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_thread.c -o CMakeFiles/glfw.dir/posix_thread.c.s
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
-_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o: _deps/glfw-src/src/nsgl_context.m
-_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o -MF CMakeFiles/glfw.dir/nsgl_context.m.o.d -o CMakeFiles/glfw.dir/nsgl_context.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/nsgl_context.m
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/nsgl_context.m.i"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/nsgl_context.m > CMakeFiles/glfw.dir/nsgl_context.m.i
-
-_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/nsgl_context.m.s"
-	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/nsgl_context.m -o CMakeFiles/glfw.dir/nsgl_context.m.s
-
 _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
 _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o: _deps/glfw-src/src/egl_context.c
 _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o"
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o -MF CMakeFiles/glfw.dir/egl_context.c.o.d -o CMakeFiles/glfw.dir/egl_context.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/egl_context.c
 
 _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.i: cmake_force
@@ -271,7 +187,7 @@ _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.s: cmake_force
 _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
 _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o: _deps/glfw-src/src/osmesa_context.c
 _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o"
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o -MF CMakeFiles/glfw.dir/osmesa_context.c.o.d -o CMakeFiles/glfw.dir/osmesa_context.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/osmesa_context.c
 
 _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.i: cmake_force
@@ -282,23 +198,197 @@ _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/osmesa_context.c.s"
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/osmesa_context.c -o CMakeFiles/glfw.dir/osmesa_context.c.s
 
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.o: _deps/glfw-src/src/null_init.c
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.o -MF CMakeFiles/glfw.dir/null_init.c.o.d -o CMakeFiles/glfw.dir/null_init.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_init.c
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/null_init.c.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_init.c > CMakeFiles/glfw.dir/null_init.c.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/null_init.c.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_init.c -o CMakeFiles/glfw.dir/null_init.c.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.o: _deps/glfw-src/src/null_monitor.c
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.o -MF CMakeFiles/glfw.dir/null_monitor.c.o.d -o CMakeFiles/glfw.dir/null_monitor.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_monitor.c
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/null_monitor.c.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_monitor.c > CMakeFiles/glfw.dir/null_monitor.c.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/null_monitor.c.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_monitor.c -o CMakeFiles/glfw.dir/null_monitor.c.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.o: _deps/glfw-src/src/null_window.c
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.o -MF CMakeFiles/glfw.dir/null_window.c.o.d -o CMakeFiles/glfw.dir/null_window.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_window.c
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/null_window.c.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_window.c > CMakeFiles/glfw.dir/null_window.c.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/null_window.c.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_window.c -o CMakeFiles/glfw.dir/null_window.c.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.o: _deps/glfw-src/src/null_joystick.c
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.o -MF CMakeFiles/glfw.dir/null_joystick.c.o.d -o CMakeFiles/glfw.dir/null_joystick.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_joystick.c
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/null_joystick.c.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_joystick.c > CMakeFiles/glfw.dir/null_joystick.c.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/null_joystick.c.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/null_joystick.c -o CMakeFiles/glfw.dir/null_joystick.c.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o: _deps/glfw-src/src/cocoa_time.c
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o -MF CMakeFiles/glfw.dir/cocoa_time.c.o.d -o CMakeFiles/glfw.dir/cocoa_time.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_time.c
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_time.c.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_time.c > CMakeFiles/glfw.dir/cocoa_time.c.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_time.c.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_time.c -o CMakeFiles/glfw.dir/cocoa_time.c.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.o: _deps/glfw-src/src/posix_module.c
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.o -MF CMakeFiles/glfw.dir/posix_module.c.o.d -o CMakeFiles/glfw.dir/posix_module.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_module.c
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/posix_module.c.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_module.c > CMakeFiles/glfw.dir/posix_module.c.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/posix_module.c.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_module.c -o CMakeFiles/glfw.dir/posix_module.c.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o: _deps/glfw-src/src/posix_thread.c
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o -MF CMakeFiles/glfw.dir/posix_thread.c.o.d -o CMakeFiles/glfw.dir/posix_thread.c.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_thread.c
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/posix_thread.c.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_thread.c > CMakeFiles/glfw.dir/posix_thread.c.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/posix_thread.c.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/posix_thread.c -o CMakeFiles/glfw.dir/posix_thread.c.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o: _deps/glfw-src/src/cocoa_init.m
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o -MF CMakeFiles/glfw.dir/cocoa_init.m.o.d -o CMakeFiles/glfw.dir/cocoa_init.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_init.m
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_init.m.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_init.m > CMakeFiles/glfw.dir/cocoa_init.m.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_init.m.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_init.m -o CMakeFiles/glfw.dir/cocoa_init.m.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o: _deps/glfw-src/src/cocoa_joystick.m
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o -MF CMakeFiles/glfw.dir/cocoa_joystick.m.o.d -o CMakeFiles/glfw.dir/cocoa_joystick.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_joystick.m
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_joystick.m.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_joystick.m > CMakeFiles/glfw.dir/cocoa_joystick.m.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_joystick.m.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_joystick.m -o CMakeFiles/glfw.dir/cocoa_joystick.m.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o: _deps/glfw-src/src/cocoa_monitor.m
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o -MF CMakeFiles/glfw.dir/cocoa_monitor.m.o.d -o CMakeFiles/glfw.dir/cocoa_monitor.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_monitor.m
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_monitor.m.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_monitor.m > CMakeFiles/glfw.dir/cocoa_monitor.m.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_monitor.m.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_monitor.m -o CMakeFiles/glfw.dir/cocoa_monitor.m.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o: _deps/glfw-src/src/cocoa_window.m
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o -MF CMakeFiles/glfw.dir/cocoa_window.m.o.d -o CMakeFiles/glfw.dir/cocoa_window.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_window.m
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/cocoa_window.m.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_window.m > CMakeFiles/glfw.dir/cocoa_window.m.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/cocoa_window.m.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/cocoa_window.m -o CMakeFiles/glfw.dir/cocoa_window.m.s
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/flags.make
+_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o: _deps/glfw-src/src/nsgl_context.m
+_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o: _deps/glfw-build/src/CMakeFiles/glfw.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object _deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o -MF CMakeFiles/glfw.dir/nsgl_context.m.o.d -o CMakeFiles/glfw.dir/nsgl_context.m.o -c /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/nsgl_context.m
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/glfw.dir/nsgl_context.m.i"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/nsgl_context.m > CMakeFiles/glfw.dir/nsgl_context.m.i
+
+_deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/glfw.dir/nsgl_context.m.s"
+	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/src/nsgl_context.m -o CMakeFiles/glfw.dir/nsgl_context.m.s
+
 # Object files for target glfw
 glfw_OBJECTS = \
 "CMakeFiles/glfw.dir/context.c.o" \
 "CMakeFiles/glfw.dir/init.c.o" \
 "CMakeFiles/glfw.dir/input.c.o" \
 "CMakeFiles/glfw.dir/monitor.c.o" \
+"CMakeFiles/glfw.dir/platform.c.o" \
 "CMakeFiles/glfw.dir/vulkan.c.o" \
 "CMakeFiles/glfw.dir/window.c.o" \
+"CMakeFiles/glfw.dir/egl_context.c.o" \
+"CMakeFiles/glfw.dir/osmesa_context.c.o" \
+"CMakeFiles/glfw.dir/null_init.c.o" \
+"CMakeFiles/glfw.dir/null_monitor.c.o" \
+"CMakeFiles/glfw.dir/null_window.c.o" \
+"CMakeFiles/glfw.dir/null_joystick.c.o" \
+"CMakeFiles/glfw.dir/cocoa_time.c.o" \
+"CMakeFiles/glfw.dir/posix_module.c.o" \
+"CMakeFiles/glfw.dir/posix_thread.c.o" \
 "CMakeFiles/glfw.dir/cocoa_init.m.o" \
 "CMakeFiles/glfw.dir/cocoa_joystick.m.o" \
 "CMakeFiles/glfw.dir/cocoa_monitor.m.o" \
 "CMakeFiles/glfw.dir/cocoa_window.m.o" \
-"CMakeFiles/glfw.dir/cocoa_time.c.o" \
-"CMakeFiles/glfw.dir/posix_thread.c.o" \
-"CMakeFiles/glfw.dir/nsgl_context.m.o" \
-"CMakeFiles/glfw.dir/egl_context.c.o" \
-"CMakeFiles/glfw.dir/osmesa_context.c.o"
+"CMakeFiles/glfw.dir/nsgl_context.m.o"
 
 # External object files for target glfw
 glfw_EXTERNAL_OBJECTS =
@@ -307,20 +397,26 @@ _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/contex
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/init.c.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/input.c.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/monitor.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.o
+_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_init.m.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_joystick.m.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_monitor.m.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_window.m.o
-_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/cocoa_time.c.o
-_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/nsgl_context.m.o
-_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o
-_deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make
 _deps/glfw-build/src/libglfw3.a: _deps/glfw-build/src/CMakeFiles/glfw.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Linking C static library libglfw3.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Linking C static library libglfw3.a"
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && $(CMAKE_COMMAND) -P CMakeFiles/glfw.dir/cmake_clean_target.cmake
 	cd /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/glfw.dir/link.txt --verbose=$(VERBOSE)
 

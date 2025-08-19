@@ -227,19 +227,6 @@ uninstall/fast:
 .PHONY : uninstall/fast
 
 #=============================================================================
-# Target rules for targets named update_mappings
-
-# Build rule for target.
-update_mappings: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 update_mappings
-.PHONY : update_mappings
-
-# fast build rule for target.
-update_mappings/fast:
-	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build.make _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build
-.PHONY : update_mappings/fast
-
-#=============================================================================
 # Target rules for targets named glfw
 
 # Build rule for target.
@@ -251,6 +238,19 @@ glfw: cmake_check_build_system
 glfw/fast:
 	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/build
 .PHONY : glfw/fast
+
+#=============================================================================
+# Target rules for targets named update_mappings
+
+# Build rule for target.
+update_mappings: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 update_mappings
+.PHONY : update_mappings
+
+# fast build rule for target.
+update_mappings/fast:
+	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build.make _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build
+.PHONY : update_mappings/fast
 
 #=============================================================================
 # Target rules for targets named BasicScene
@@ -289,6 +289,54 @@ CoreEngine/Graphics/GraphicsDevice.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/GraphicsDevice.cpp.s
 .PHONY : CoreEngine/Graphics/GraphicsDevice.cpp.s
 
+CoreEngine/Graphics/Material.o: CoreEngine/Graphics/Material.cpp.o
+.PHONY : CoreEngine/Graphics/Material.o
+
+# target to build an object file
+CoreEngine/Graphics/Material.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o
+.PHONY : CoreEngine/Graphics/Material.cpp.o
+
+CoreEngine/Graphics/Material.i: CoreEngine/Graphics/Material.cpp.i
+.PHONY : CoreEngine/Graphics/Material.i
+
+# target to preprocess a source file
+CoreEngine/Graphics/Material.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.i
+.PHONY : CoreEngine/Graphics/Material.cpp.i
+
+CoreEngine/Graphics/Material.s: CoreEngine/Graphics/Material.cpp.s
+.PHONY : CoreEngine/Graphics/Material.s
+
+# target to generate assembly for a file
+CoreEngine/Graphics/Material.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.s
+.PHONY : CoreEngine/Graphics/Material.cpp.s
+
+CoreEngine/Graphics/PrimitiveMeshGenerator.o: CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o
+.PHONY : CoreEngine/Graphics/PrimitiveMeshGenerator.o
+
+# target to build an object file
+CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o
+.PHONY : CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o
+
+CoreEngine/Graphics/PrimitiveMeshGenerator.i: CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.i
+.PHONY : CoreEngine/Graphics/PrimitiveMeshGenerator.i
+
+# target to preprocess a source file
+CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.i
+.PHONY : CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.i
+
+CoreEngine/Graphics/PrimitiveMeshGenerator.s: CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.s
+.PHONY : CoreEngine/Graphics/PrimitiveMeshGenerator.s
+
+# target to generate assembly for a file
+CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.s
+.PHONY : CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.s
+
 CoreEngine/Graphics/VulkanContext.o: CoreEngine/Graphics/VulkanContext.cpp.o
 .PHONY : CoreEngine/Graphics/VulkanContext.o
 
@@ -312,6 +360,30 @@ CoreEngine/Graphics/VulkanContext.s: CoreEngine/Graphics/VulkanContext.cpp.s
 CoreEngine/Graphics/VulkanContext.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanContext.cpp.s
 .PHONY : CoreEngine/Graphics/VulkanContext.cpp.s
+
+CoreEngine/Graphics/VulkanMesh.o: CoreEngine/Graphics/VulkanMesh.cpp.o
+.PHONY : CoreEngine/Graphics/VulkanMesh.o
+
+# target to build an object file
+CoreEngine/Graphics/VulkanMesh.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o
+.PHONY : CoreEngine/Graphics/VulkanMesh.cpp.o
+
+CoreEngine/Graphics/VulkanMesh.i: CoreEngine/Graphics/VulkanMesh.cpp.i
+.PHONY : CoreEngine/Graphics/VulkanMesh.i
+
+# target to preprocess a source file
+CoreEngine/Graphics/VulkanMesh.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.i
+.PHONY : CoreEngine/Graphics/VulkanMesh.cpp.i
+
+CoreEngine/Graphics/VulkanMesh.s: CoreEngine/Graphics/VulkanMesh.cpp.s
+.PHONY : CoreEngine/Graphics/VulkanMesh.s
+
+# target to generate assembly for a file
+CoreEngine/Graphics/VulkanMesh.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.s
+.PHONY : CoreEngine/Graphics/VulkanMesh.cpp.s
 
 CoreEngine/Launcher/Launcher.o: CoreEngine/Launcher/Launcher.cpp.o
 .PHONY : CoreEngine/Launcher/Launcher.o
@@ -360,6 +432,174 @@ CoreEngine/Launcher/main.s: CoreEngine/Launcher/main.cpp.s
 CoreEngine/Launcher/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeLauncher.dir/build.make CMakeFiles/KanaeLauncher.dir/CoreEngine/Launcher/main.cpp.s
 .PHONY : CoreEngine/Launcher/main.cpp.s
+
+CoreEngine/Scene/Components/CameraComponent.o: CoreEngine/Scene/Components/CameraComponent.cpp.o
+.PHONY : CoreEngine/Scene/Components/CameraComponent.o
+
+# target to build an object file
+CoreEngine/Scene/Components/CameraComponent.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o
+.PHONY : CoreEngine/Scene/Components/CameraComponent.cpp.o
+
+CoreEngine/Scene/Components/CameraComponent.i: CoreEngine/Scene/Components/CameraComponent.cpp.i
+.PHONY : CoreEngine/Scene/Components/CameraComponent.i
+
+# target to preprocess a source file
+CoreEngine/Scene/Components/CameraComponent.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.i
+.PHONY : CoreEngine/Scene/Components/CameraComponent.cpp.i
+
+CoreEngine/Scene/Components/CameraComponent.s: CoreEngine/Scene/Components/CameraComponent.cpp.s
+.PHONY : CoreEngine/Scene/Components/CameraComponent.s
+
+# target to generate assembly for a file
+CoreEngine/Scene/Components/CameraComponent.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.s
+.PHONY : CoreEngine/Scene/Components/CameraComponent.cpp.s
+
+CoreEngine/Scene/Components/LightComponent.o: CoreEngine/Scene/Components/LightComponent.cpp.o
+.PHONY : CoreEngine/Scene/Components/LightComponent.o
+
+# target to build an object file
+CoreEngine/Scene/Components/LightComponent.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o
+.PHONY : CoreEngine/Scene/Components/LightComponent.cpp.o
+
+CoreEngine/Scene/Components/LightComponent.i: CoreEngine/Scene/Components/LightComponent.cpp.i
+.PHONY : CoreEngine/Scene/Components/LightComponent.i
+
+# target to preprocess a source file
+CoreEngine/Scene/Components/LightComponent.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.i
+.PHONY : CoreEngine/Scene/Components/LightComponent.cpp.i
+
+CoreEngine/Scene/Components/LightComponent.s: CoreEngine/Scene/Components/LightComponent.cpp.s
+.PHONY : CoreEngine/Scene/Components/LightComponent.s
+
+# target to generate assembly for a file
+CoreEngine/Scene/Components/LightComponent.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.s
+.PHONY : CoreEngine/Scene/Components/LightComponent.cpp.s
+
+CoreEngine/Scene/Components/MeshComponent.o: CoreEngine/Scene/Components/MeshComponent.cpp.o
+.PHONY : CoreEngine/Scene/Components/MeshComponent.o
+
+# target to build an object file
+CoreEngine/Scene/Components/MeshComponent.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o
+.PHONY : CoreEngine/Scene/Components/MeshComponent.cpp.o
+
+CoreEngine/Scene/Components/MeshComponent.i: CoreEngine/Scene/Components/MeshComponent.cpp.i
+.PHONY : CoreEngine/Scene/Components/MeshComponent.i
+
+# target to preprocess a source file
+CoreEngine/Scene/Components/MeshComponent.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.i
+.PHONY : CoreEngine/Scene/Components/MeshComponent.cpp.i
+
+CoreEngine/Scene/Components/MeshComponent.s: CoreEngine/Scene/Components/MeshComponent.cpp.s
+.PHONY : CoreEngine/Scene/Components/MeshComponent.s
+
+# target to generate assembly for a file
+CoreEngine/Scene/Components/MeshComponent.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.s
+.PHONY : CoreEngine/Scene/Components/MeshComponent.cpp.s
+
+CoreEngine/Scene/Components/Transform.o: CoreEngine/Scene/Components/Transform.cpp.o
+.PHONY : CoreEngine/Scene/Components/Transform.o
+
+# target to build an object file
+CoreEngine/Scene/Components/Transform.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o
+.PHONY : CoreEngine/Scene/Components/Transform.cpp.o
+
+CoreEngine/Scene/Components/Transform.i: CoreEngine/Scene/Components/Transform.cpp.i
+.PHONY : CoreEngine/Scene/Components/Transform.i
+
+# target to preprocess a source file
+CoreEngine/Scene/Components/Transform.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.i
+.PHONY : CoreEngine/Scene/Components/Transform.cpp.i
+
+CoreEngine/Scene/Components/Transform.s: CoreEngine/Scene/Components/Transform.cpp.s
+.PHONY : CoreEngine/Scene/Components/Transform.s
+
+# target to generate assembly for a file
+CoreEngine/Scene/Components/Transform.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.s
+.PHONY : CoreEngine/Scene/Components/Transform.cpp.s
+
+CoreEngine/Scene/Entity.o: CoreEngine/Scene/Entity.cpp.o
+.PHONY : CoreEngine/Scene/Entity.o
+
+# target to build an object file
+CoreEngine/Scene/Entity.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o
+.PHONY : CoreEngine/Scene/Entity.cpp.o
+
+CoreEngine/Scene/Entity.i: CoreEngine/Scene/Entity.cpp.i
+.PHONY : CoreEngine/Scene/Entity.i
+
+# target to preprocess a source file
+CoreEngine/Scene/Entity.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.i
+.PHONY : CoreEngine/Scene/Entity.cpp.i
+
+CoreEngine/Scene/Entity.s: CoreEngine/Scene/Entity.cpp.s
+.PHONY : CoreEngine/Scene/Entity.s
+
+# target to generate assembly for a file
+CoreEngine/Scene/Entity.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.s
+.PHONY : CoreEngine/Scene/Entity.cpp.s
+
+CoreEngine/Scene/Scene.o: CoreEngine/Scene/Scene.cpp.o
+.PHONY : CoreEngine/Scene/Scene.o
+
+# target to build an object file
+CoreEngine/Scene/Scene.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o
+.PHONY : CoreEngine/Scene/Scene.cpp.o
+
+CoreEngine/Scene/Scene.i: CoreEngine/Scene/Scene.cpp.i
+.PHONY : CoreEngine/Scene/Scene.i
+
+# target to preprocess a source file
+CoreEngine/Scene/Scene.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.i
+.PHONY : CoreEngine/Scene/Scene.cpp.i
+
+CoreEngine/Scene/Scene.s: CoreEngine/Scene/Scene.cpp.s
+.PHONY : CoreEngine/Scene/Scene.s
+
+# target to generate assembly for a file
+CoreEngine/Scene/Scene.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.s
+.PHONY : CoreEngine/Scene/Scene.cpp.s
+
+CoreEngine/UI/EditorUI.o: CoreEngine/UI/EditorUI.cpp.o
+.PHONY : CoreEngine/UI/EditorUI.o
+
+# target to build an object file
+CoreEngine/UI/EditorUI.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o
+.PHONY : CoreEngine/UI/EditorUI.cpp.o
+
+CoreEngine/UI/EditorUI.i: CoreEngine/UI/EditorUI.cpp.i
+.PHONY : CoreEngine/UI/EditorUI.i
+
+# target to preprocess a source file
+CoreEngine/UI/EditorUI.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.i
+.PHONY : CoreEngine/UI/EditorUI.cpp.i
+
+CoreEngine/UI/EditorUI.s: CoreEngine/UI/EditorUI.cpp.s
+.PHONY : CoreEngine/UI/EditorUI.s
+
+# target to generate assembly for a file
+CoreEngine/UI/EditorUI.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.s
+.PHONY : CoreEngine/UI/EditorUI.cpp.s
 
 _deps/imgui-src/backends/imgui_impl_glfw.o: _deps/imgui-src/backends/imgui_impl_glfw.cpp.o
 .PHONY : _deps/imgui-src/backends/imgui_impl_glfw.o
@@ -600,15 +840,45 @@ help:
 	@echo "... CoreEngine/Graphics/GraphicsDevice.o"
 	@echo "... CoreEngine/Graphics/GraphicsDevice.i"
 	@echo "... CoreEngine/Graphics/GraphicsDevice.s"
+	@echo "... CoreEngine/Graphics/Material.o"
+	@echo "... CoreEngine/Graphics/Material.i"
+	@echo "... CoreEngine/Graphics/Material.s"
+	@echo "... CoreEngine/Graphics/PrimitiveMeshGenerator.o"
+	@echo "... CoreEngine/Graphics/PrimitiveMeshGenerator.i"
+	@echo "... CoreEngine/Graphics/PrimitiveMeshGenerator.s"
 	@echo "... CoreEngine/Graphics/VulkanContext.o"
 	@echo "... CoreEngine/Graphics/VulkanContext.i"
 	@echo "... CoreEngine/Graphics/VulkanContext.s"
+	@echo "... CoreEngine/Graphics/VulkanMesh.o"
+	@echo "... CoreEngine/Graphics/VulkanMesh.i"
+	@echo "... CoreEngine/Graphics/VulkanMesh.s"
 	@echo "... CoreEngine/Launcher/Launcher.o"
 	@echo "... CoreEngine/Launcher/Launcher.i"
 	@echo "... CoreEngine/Launcher/Launcher.s"
 	@echo "... CoreEngine/Launcher/main.o"
 	@echo "... CoreEngine/Launcher/main.i"
 	@echo "... CoreEngine/Launcher/main.s"
+	@echo "... CoreEngine/Scene/Components/CameraComponent.o"
+	@echo "... CoreEngine/Scene/Components/CameraComponent.i"
+	@echo "... CoreEngine/Scene/Components/CameraComponent.s"
+	@echo "... CoreEngine/Scene/Components/LightComponent.o"
+	@echo "... CoreEngine/Scene/Components/LightComponent.i"
+	@echo "... CoreEngine/Scene/Components/LightComponent.s"
+	@echo "... CoreEngine/Scene/Components/MeshComponent.o"
+	@echo "... CoreEngine/Scene/Components/MeshComponent.i"
+	@echo "... CoreEngine/Scene/Components/MeshComponent.s"
+	@echo "... CoreEngine/Scene/Components/Transform.o"
+	@echo "... CoreEngine/Scene/Components/Transform.i"
+	@echo "... CoreEngine/Scene/Components/Transform.s"
+	@echo "... CoreEngine/Scene/Entity.o"
+	@echo "... CoreEngine/Scene/Entity.i"
+	@echo "... CoreEngine/Scene/Entity.s"
+	@echo "... CoreEngine/Scene/Scene.o"
+	@echo "... CoreEngine/Scene/Scene.i"
+	@echo "... CoreEngine/Scene/Scene.s"
+	@echo "... CoreEngine/UI/EditorUI.o"
+	@echo "... CoreEngine/UI/EditorUI.i"
+	@echo "... CoreEngine/UI/EditorUI.s"
 	@echo "... _deps/imgui-src/backends/imgui_impl_glfw.o"
 	@echo "... _deps/imgui-src/backends/imgui_impl_glfw.i"
 	@echo "... _deps/imgui-src/backends/imgui_impl_glfw.s"

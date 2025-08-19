@@ -4,7 +4,7 @@
 #include <string>
 #include <vector>
 #include <unordered_map>
-#include "../Math/Transform.h"
+#include "Components/Transform.h"
 #include "Entity.h"
 #include "Components/Component.h"
 #include "Components/MeshComponent.h"
@@ -50,6 +50,10 @@ public:
     
     const std::string& getName() const { return m_name; }
     void setName(const std::string& name) { m_name = name; }
+    
+    // Entity iteration
+    const std::vector<std::shared_ptr<Entity>>& getEntities() const { return entities; }
+    void clearEntities() { entities.clear(); m_entityMap.clear(); m_entityNameMap.clear(); }
 
 private:
     std::string m_name;
@@ -60,6 +64,10 @@ private:
     CameraComponent* m_activeCamera = nullptr;
     bool m_lightingDirty = true;
     bool m_reflectionsDirty = true;
+    
+    // Friend function for Entity to update name mappings
+    void updateEntityName(Entity* entity, const std::string& oldName, const std::string& newName);
+    friend class Entity;
 };
 
 } // namespace Kanae 

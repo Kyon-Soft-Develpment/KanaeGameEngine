@@ -1,13 +1,29 @@
 #pragma once
 
+#include <vulkan/vulkan.h>
+#include <glm/glm.hpp>
 #include <memory>
 #include <string>
 #include <unordered_map>
-#include <glm/glm.hpp>
 #include "Shader.h"
 #include "Texture.h"
 
 namespace Kanae {
+
+enum class AlphaMode {
+    Opaque = 0,
+    Mask = 1,
+    Blend = 2
+};
+
+struct MaterialUniformData {
+    glm::vec4 albedo;                    // RGB + unused
+    glm::vec3 metallicRoughnessAO;       // Metallic, Roughness, AO
+    glm::vec4 emissive;                  // RGB + Normal Strength
+    float alphaCutoff;
+    float alphaMode;
+    float padding[2];                    // Align to 16 bytes
+};
 
 class Material {
 public:
@@ -38,17 +54,36 @@ public:
     glm::mat4 getMatrix4(const std::string& name) const;
 
     // PBR properties
-    void setAlbedo(const glm::vec3& albedo) { m_albedo = albedo; }
-    void setMetallic(float metallic) { m_metallic = metallic; }
-    void setRoughness(float roughness) { m_roughness = roughness; }
-    void setAO(float ao) { m_ao = ao; }
-    void setEmissive(const glm::vec3& emissive) { m_emissive = emissive; }
+    void setAlbedo(const glm::vec3& albedo);
+    void setMetallic(float metallic);
+    void setRoughness(float roughness);
+    void setAO(float ao);
+    void setEmissive(const glm::vec3& emissive);
+    void setEmissiveIntensity(float intensity);
+    void setNormalStrength(float strength);
+    
+    // Alpha properties
+    void setAlphaCutoff(float cutoff);
+    void setAlphaMode(AlphaMode mode);
 
     const glm::vec3& getAlbedo() const { return m_albedo; }
     float getMetallic() const { return m_metallic; }
     float getRoughness() const { return m_roughness; }
     float getAO() const { return m_ao; }
     const glm::vec3& getEmissive() const { return m_emissive; }
+    float getEmissiveIntensity() const { return m_emissiveIntensity; }
+    float getNormalStrength() const { return m_normalStrength; }
+    float getAlphaCutoff() const { return m_alphaCutoff; }
+    AlphaMode getAlphaMode() const { return m_alphaMode; }
+
+    // Utility methods
+    bool isTransparent() const;
+    bool usesAlphaCutoff() const;
+
+    // Vulkan binding
+    void bindVulkan(VkCommandBuffer commandBuffer);
+    void updateUniformBuffer();
+    const MaterialUniformData& getUniformData() const { return m_uniformData; }
 
 private:
     std::shared_ptr<Shader> m_shader;
@@ -67,6 +102,15 @@ private:
     float m_roughness = 0.5f;
     float m_ao = 1.0f;
     glm::vec3 m_emissive = glm::vec3(0.0f);
+    float m_emissiveIntensity = 0.0f;
+    float m_normalStrength = 1.0f;
+    
+    // Alpha properties
+    float m_alphaCutoff = 0.5f;
+    AlphaMode m_alphaMode = AlphaMode::Opaque;
+
+    // Uniform data for GPU
+    MaterialUniformData m_uniformData;
 };
 
 } // namespace Kanae 

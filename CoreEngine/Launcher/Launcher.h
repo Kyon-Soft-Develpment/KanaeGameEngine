@@ -34,6 +34,7 @@ private:
     bool createProjectDirectory(const Project& project);
     void createProjectFiles(const Project& project);
     void createNewProject(const Project& project);
+    void openProject(const Project& project);
     void loadProjects();
     void saveProjects();
     void renderProjectList();

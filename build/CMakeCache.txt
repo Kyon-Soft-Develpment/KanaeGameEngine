@@ -336,6 +336,9 @@ GIT_EXECUTABLE:FILEPATH=/opt/homebrew/bin/git
 //Value Computed by CMake
 GLFW_BINARY_DIR:STATIC=/Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-build
 
+//Build support for Cocoa
+GLFW_BUILD_COCOA:BOOL=ON
+
 //Build the GLFW documentation
 GLFW_BUILD_DOCS:BOOL=OFF
 
@@ -351,11 +354,17 @@ GLFW_INSTALL:BOOL=ON
 //Value Computed by CMake
 GLFW_IS_TOP_LEVEL:STATIC=OFF
 
+//Library type override for GLFW (SHARED, STATIC, OBJECT, or empty
+// to follow BUILD_SHARED_LIBS)
+GLFW_LIBRARY_TYPE:STRING=
+
 //Value Computed by CMake
 GLFW_SOURCE_DIR:STATIC=/Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src
 
 //Use OSMesa for offscreen context creation
 GLFW_USE_OSMESA:BOOL=OFF
+
+GLFW_USE_VULKAN:BOOL=ON
 
 //Assume the Vulkan loader is linked with the application
 GLFW_VULKAN_STATIC:BOOL=OFF
@@ -396,6 +405,12 @@ KanaeGameEngine_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 KanaeGameEngine_SOURCE_DIR:STATIC=/Users/malexander/Documents/KanaeGameEngine
 
+//Arguments to supply to pkg-config
+PKG_CONFIG_ARGN:STRING=
+
+//pkg-config executable
+PKG_CONFIG_EXECUTABLE:FILEPATH=/opt/homebrew/bin/pkg-config
+
 //Path to a program.
 Vulkan_GLSLANG_VALIDATOR_EXECUTABLE:FILEPATH=Vulkan_GLSLANG_VALIDATOR_EXECUTABLE-NOTFOUND
 
@@ -425,6 +440,9 @@ nlohmann_json_IS_TOP_LEVEL:STATIC=OFF
 
 //Value Computed by CMake
 nlohmann_json_SOURCE_DIR:STATIC=/Users/malexander/Documents/KanaeGameEngine/build/_deps/json-src
+
+//Path to a library.
+pkgcfg_lib_GLFW3_glfw:FILEPATH=/opt/homebrew/Cellar/glfw/3.4/lib/libglfw.dylib
 
 
 ########################
@@ -606,17 +624,62 @@ CMAKE_TAPI-ADVANCED:INTERNAL=1
 CMAKE_UNAME:INTERNAL=/usr/bin/uname
 //ADVANCED property for variable: CMAKE_VERBOSE_MAKEFILE
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
+//Details about finding PkgConfig
+FIND_PACKAGE_MESSAGE_DETAILS_PkgConfig:INTERNAL=[/opt/homebrew/bin/pkg-config][v2.5.1()]
 //Details about finding Threads
 FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
 //Details about finding Vulkan
-FIND_PACKAGE_MESSAGE_DETAILS_Vulkan:INTERNAL=[/opt/homebrew/lib/libMoltenVK.dylib][/opt/homebrew/include][ missing components: glslc glslangValidator][v1.4.318()]
+FIND_PACKAGE_MESSAGE_DETAILS_Vulkan:INTERNAL=[/opt/homebrew/lib/libMoltenVK.dylib][/opt/homebrew/include][ missing components: glslc glslangValidator][v1.4.320()]
 //ADVANCED property for variable: GIT_EXECUTABLE
 GIT_EXECUTABLE-ADVANCED:INTERNAL=1
+GLFW3_CFLAGS:INTERNAL=-I/opt/homebrew/Cellar/glfw/3.4/include
+GLFW3_CFLAGS_I:INTERNAL=
+GLFW3_CFLAGS_OTHER:INTERNAL=
+GLFW3_FOUND:INTERNAL=1
+GLFW3_INCLUDEDIR:INTERNAL=/opt/homebrew/Cellar/glfw/3.4/include
+GLFW3_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/glfw/3.4/include
+GLFW3_LDFLAGS:INTERNAL=-L/opt/homebrew/Cellar/glfw/3.4/lib;-lglfw
+GLFW3_LDFLAGS_OTHER:INTERNAL=
+GLFW3_LIBDIR:INTERNAL=/opt/homebrew/Cellar/glfw/3.4/lib
+GLFW3_LIBRARIES:INTERNAL=glfw
+GLFW3_LIBRARY_DIRS:INTERNAL=/opt/homebrew/Cellar/glfw/3.4/lib
+GLFW3_LIBS:INTERNAL=
+GLFW3_LIBS_L:INTERNAL=
+GLFW3_LIBS_OTHER:INTERNAL=
+GLFW3_LIBS_PATHS:INTERNAL=
+GLFW3_MODULE_NAME:INTERNAL=glfw3
+GLFW3_PREFIX:INTERNAL=/opt/homebrew/Cellar/glfw/3.4
+GLFW3_STATIC_CFLAGS:INTERNAL=-I/opt/homebrew/Cellar/glfw/3.4/include
+GLFW3_STATIC_CFLAGS_I:INTERNAL=
+GLFW3_STATIC_CFLAGS_OTHER:INTERNAL=
+GLFW3_STATIC_INCLUDE_DIRS:INTERNAL=/opt/homebrew/Cellar/glfw/3.4/include
+GLFW3_STATIC_LDFLAGS:INTERNAL=-L/opt/homebrew/Cellar/glfw/3.4/lib;-lglfw;-framework;Cocoa;-framework;IOKit;-framework;CoreFoundation
+GLFW3_STATIC_LDFLAGS_OTHER:INTERNAL=-framework;Cocoa;-framework;IOKit;-framework;CoreFoundation
+GLFW3_STATIC_LIBDIR:INTERNAL=
+GLFW3_STATIC_LIBRARIES:INTERNAL=glfw
+GLFW3_STATIC_LIBRARY_DIRS:INTERNAL=/opt/homebrew/Cellar/glfw/3.4/lib
+GLFW3_STATIC_LIBS:INTERNAL=
+GLFW3_STATIC_LIBS_L:INTERNAL=
+GLFW3_STATIC_LIBS_OTHER:INTERNAL=
+GLFW3_STATIC_LIBS_PATHS:INTERNAL=
+GLFW3_VERSION:INTERNAL=3.4.0
+GLFW3_glfw3_INCLUDEDIR:INTERNAL=
+GLFW3_glfw3_LIBDIR:INTERNAL=
+GLFW3_glfw3_PREFIX:INTERNAL=
+GLFW3_glfw3_VERSION:INTERNAL=
+//GLFW pkg-config Libs.private
+GLFW_PKG_CONFIG_LIBS_PRIVATE:INTERNAL= -framework Cocoa -framework IOKit -framework CoreFoundation
+//GLFW pkg-config Requires.private
+GLFW_PKG_CONFIG_REQUIRES_PRIVATE:INTERNAL=
 //Build the unit tests when BUILD_TESTING is enabled.
 JSON_BuildTests:INTERNAL=OFF
 //Install CMake targets during install step.
 JSON_Install:INTERNAL=OFF
 NLOHMANN_JSON_CONFIG_INSTALL_DIR:INTERNAL=share/cmake/nlohmann_json
+//ADVANCED property for variable: PKG_CONFIG_ARGN
+PKG_CONFIG_ARGN-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: PKG_CONFIG_EXECUTABLE
+PKG_CONFIG_EXECUTABLE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: Vulkan_GLSLANG_VALIDATOR_EXECUTABLE
 Vulkan_GLSLANG_VALIDATOR_EXECUTABLE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: Vulkan_GLSLC_EXECUTABLE
@@ -627,4 +690,9 @@ Vulkan_INCLUDE_DIR-ADVANCED:INTERNAL=1
 Vulkan_LIBRARY-ADVANCED:INTERNAL=1
 //CMAKE_INSTALL_PREFIX during last run
 _GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=/usr/local
+__pkg_config_arguments_GLFW3:INTERNAL=REQUIRED;glfw3
+__pkg_config_checked_GLFW3:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_GLFW3_glfw
+pkgcfg_lib_GLFW3_glfw-ADVANCED:INTERNAL=1
+prefix_result:INTERNAL=/opt/homebrew/Cellar/glfw/3.4/lib
 

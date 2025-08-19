@@ -117,31 +117,88 @@ void Launcher::initImGui() {
     if (!ImGui_ImplVulkan_Init(&init_info, m_vulkanContext.getRenderPass())) {
         throw std::runtime_error("Failed to initialize ImGui Vulkan implementation");
     }
+
+    // Upload ImGui fonts
+    VkCommandBuffer command_buffer = m_vulkanContext.getCurrentCommandBuffer();
+    
+    // We need a temporary command buffer for this, let's create one
+    VkCommandPoolCreateInfo poolInfo{};
+    poolInfo.sType = VK_STRUCTURE_TYPE_COMMAND_POOL_CREATE_INFO;
+    poolInfo.queueFamilyIndex = m_vulkanContext.getGraphicsQueueFamily();
+    poolInfo.flags = VK_COMMAND_POOL_CREATE_TRANSIENT_BIT;
+
+    VkCommandPool tempPool;
+    vkCreateCommandPool(m_vulkanContext.getDevice(), &poolInfo, nullptr, &tempPool);
+
+    VkCommandBufferAllocateInfo allocInfo{};
+    allocInfo.sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_ALLOCATE_INFO;
+    allocInfo.commandPool = tempPool;
+    allocInfo.level = VK_COMMAND_BUFFER_LEVEL_PRIMARY;
+    allocInfo.commandBufferCount = 1;
+
+    VkCommandBuffer tempCommandBuffer;
+    vkAllocateCommandBuffers(m_vulkanContext.getDevice(), &allocInfo, &tempCommandBuffer);
+
+    VkCommandBufferBeginInfo beginInfo{};
+    beginInfo.sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_BEGIN_INFO;
+    beginInfo.flags = VK_COMMAND_BUFFER_USAGE_ONE_TIME_SUBMIT_BIT;
+
+    vkBeginCommandBuffer(tempCommandBuffer, &beginInfo);
+    ImGui_ImplVulkan_CreateFontsTexture(tempCommandBuffer);
+    vkEndCommandBuffer(tempCommandBuffer);
+
+    VkSubmitInfo submitInfo{};
+    submitInfo.sType = VK_STRUCTURE_TYPE_SUBMIT_INFO;
+    submitInfo.commandBufferCount = 1;
+    submitInfo.pCommandBuffers = &tempCommandBuffer;
+
+    vkQueueSubmit(m_vulkanContext.getGraphicsQueue(), 1, &submitInfo, VK_NULL_HANDLE);
+    vkQueueWaitIdle(m_vulkanContext.getGraphicsQueue());
+
+    ImGui_ImplVulkan_DestroyFontUploadObjects();
+
+    vkDestroyCommandPool(m_vulkanContext.getDevice(), tempPool, nullptr);
 }
 
 void Launcher::run() {
+    std::cout << "Starting main loop..." << std::endl;
+    
     while (!glfwWindowShouldClose(m_window)) {
         glfwPollEvents();
 
+        // Start ImGui frame
         ImGui_ImplVulkan_NewFrame();
         ImGui_ImplGlfw_NewFrame();
         ImGui::NewFrame();
 
+        // Render launcher UI
         renderProjectList();
         renderProjectDetails();
+        
         if (m_showNewProjectDialog) {
             renderNewProjectDialog();
         }
 
+        // Render ImGui
         ImGui::Render();
 
+        // Vulkan rendering
         if (m_vulkanContext.beginFrame()) {
-            ImGui_ImplVulkan_RenderDrawData(ImGui::GetDrawData(), m_vulkanContext.getCurrentCommandBuffer());
+            m_vulkanContext.beginRenderPass();
+            
+            // Render ImGui
+            ImDrawData* draw_data = ImGui::GetDrawData();
+            if (draw_data) {
+                ImGui_ImplVulkan_RenderDrawData(draw_data, m_vulkanContext.getCurrentCommandBuffer());
+            }
+            
+            m_vulkanContext.endRenderPass();
             m_vulkanContext.endFrame();
         }
     }
 
     vkDeviceWaitIdle(m_vulkanContext.getDevice());
+    std::cout << "Main loop finished." << std::endl;
 }
 
 void Launcher::cleanup() {
@@ -211,7 +268,7 @@ void Launcher::renderProjectDetails() {
         ImGui::Text("Last Modified: %s", project.last_modified.c_str());
 
         if (ImGui::Button("Open Project")) {
-            // TODO: Implement project opening
+            openProject(project);
         }
 
         ImGui::End();
@@ -301,4 +358,13 @@ void Launcher::createNewProject(const Project& project) {
         m_projects.push_back(project);
         saveProjects();
     }
+}
+
+void Launcher::openProject(const Project& project) {
+    std::cout << "Opening project: " << project.name << std::endl;
+    std::cout << "Project path: " << project.path << std::endl;
+    
+    // TODO: Launch the main engine with this project
+    // For now, we'll close the launcher and the user can manually start the engine
+    glfwSetWindowShouldClose(m_window, GLFW_TRUE);
 } 

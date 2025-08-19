@@ -43,6 +43,10 @@ public:
     VkCommandBuffer getCurrentCommandBuffer() const { return commandBuffers[currentFrame]; }
     uint32_t getSwapchainImageCount() const { return static_cast<uint32_t>(swapchainImages.size()); }
     VkDescriptorPool getDescriptorPool() const { return descriptorPool; }
+    
+    // Command buffer helpers
+    VkCommandBuffer beginSingleTimeCommands();
+    void endSingleTimeCommands(VkCommandBuffer commandBuffer);
 
 private:
     void createSwapchain();

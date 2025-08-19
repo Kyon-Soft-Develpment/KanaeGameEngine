@@ -100,10 +100,52 @@ CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/GraphicsDevice.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/GraphicsDevice.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/GraphicsDevice.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/GraphicsDevice.cpp.s
 
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/Material.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/Material.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/Material.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/Material.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.s
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/VulkanMesh.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/VulkanMesh.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/VulkanMesh.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/VulkanMesh.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.s
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.s
+
 CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
 CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Launcher/Launcher.cpp
 CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Launcher/Launcher.cpp
 
 CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.i: cmake_force
@@ -114,21 +156,139 @@ CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Launcher/Launcher.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.s
 
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Scene.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Scene.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Scene.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Scene.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.s
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Entity.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Entity.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Entity.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Entity.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.s
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/Transform.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/Transform.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/Transform.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/Transform.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.s
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/MeshComponent.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/MeshComponent.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/MeshComponent.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/MeshComponent.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.s
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/CameraComponent.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/CameraComponent.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/CameraComponent.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/CameraComponent.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.s
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/LightComponent.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/LightComponent.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/LightComponent.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Scene/Components/LightComponent.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.s
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o: CMakeFiles/KanaeEngine.dir/flags.make
+CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o: /Users/malexander/Documents/KanaeGameEngine/CoreEngine/UI/EditorUI.cpp
+CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o: CMakeFiles/KanaeEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o -MF CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o.d -o CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o -c /Users/malexander/Documents/KanaeGameEngine/CoreEngine/UI/EditorUI.cpp
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/malexander/Documents/KanaeGameEngine/CoreEngine/UI/EditorUI.cpp > CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.i
+
+CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/malexander/Documents/KanaeGameEngine/CoreEngine/UI/EditorUI.cpp -o CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.s
+
 # Object files for target KanaeEngine
 KanaeEngine_OBJECTS = \
 "CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanContext.cpp.o" \
 "CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/GraphicsDevice.cpp.o" \
-"CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o"
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o" \
+"CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o"
 
 # External object files for target KanaeEngine
 KanaeEngine_EXTERNAL_OBJECTS =
 
 libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanContext.cpp.o
 libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/GraphicsDevice.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/Material.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/VulkanMesh.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Graphics/PrimitiveMeshGenerator.cpp.o
 libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Launcher/Launcher.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Scene.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Entity.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/Transform.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/MeshComponent.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/CameraComponent.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/Scene/Components/LightComponent.cpp.o
+libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/CoreEngine/UI/EditorUI.cpp.o
 libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/build.make
 libKanaeEngine.a: CMakeFiles/KanaeEngine.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX static library libKanaeEngine.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX static library libKanaeEngine.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/KanaeEngine.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/KanaeEngine.dir/link.txt --verbose=$(VERBOSE)
 

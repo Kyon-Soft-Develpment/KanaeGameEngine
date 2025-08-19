@@ -2,6 +2,8 @@
 
 #include <glm/glm.hpp>
 #include <glm/gtc/quaternion.hpp>
+#include <glm/gtx/quaternion.hpp>
+#include <glm/gtc/matrix_transform.hpp>
 #include "Component.h"
 
 namespace Kanae {
@@ -11,18 +13,54 @@ public:
     Transform() = default;
     virtual ~Transform() = default;
 
-    void setPosition(const glm::vec3& pos) { position = pos; }
-    void setRotation(const glm::vec3& rot) { rotation = rot; }
-    void setScale(const glm::vec3& scl) { scale = scl; }
+    // Component interface
+    const char* getTypeName() const override { return "Transform"; }
 
-    const glm::vec3& getPosition() const { return position; }
-    const glm::vec3& getRotation() const { return rotation; }
-    const glm::vec3& getScale() const { return scale; }
+    // Position
+    const glm::vec3& getPosition() const { return m_position; }
+    void setPosition(const glm::vec3& position);
+    void translate(const glm::vec3& delta);
+
+    // Rotation (quaternion-based)
+    const glm::quat& getRotation() const { return m_rotation; }
+    void setRotation(const glm::quat& rotation);
+    void setRotation(const glm::vec3& eulerAngles);
+    void rotate(const glm::quat& rotation);
+    void rotate(const glm::vec3& eulerAngles);
+    glm::vec3 getEulerAngles() const;
+
+    // Scale
+    const glm::vec3& getScale() const { return m_scale; }
+    void setScale(const glm::vec3& scale);
+    void scale(const glm::vec3& scale);
+
+    // Directions
+    glm::vec3 getForward() const;
+    glm::vec3 getRight() const;
+    glm::vec3 getUp() const;
+
+    // Matrices
+    const glm::mat4& getLocalMatrix();
+    const glm::mat4& getWorldMatrix();
+    void setParent(Transform* parent);
+    Transform* getParent() const { return m_parent; }
+
+    // Mark as dirty when transform changes
+    void setDirty() { m_isDirty = true; }
+    bool isDirty() const { return m_isDirty; }
 
 private:
-    glm::vec3 position = glm::vec3(0.0f);
-    glm::vec3 rotation = glm::vec3(0.0f);
-    glm::vec3 scale = glm::vec3(1.0f);
+    void updateMatrices();
+
+    glm::vec3 m_position = glm::vec3(0.0f);
+    glm::quat m_rotation = glm::quat(1.0f, 0.0f, 0.0f, 0.0f);
+    glm::vec3 m_scale = glm::vec3(1.0f);
+
+    glm::mat4 m_localMatrix = glm::mat4(1.0f);
+    glm::mat4 m_worldMatrix = glm::mat4(1.0f);
+    
+    Transform* m_parent = nullptr;
+    bool m_isDirty = true;
 };
 
 } // namespace Kanae 

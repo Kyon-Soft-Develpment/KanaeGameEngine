@@ -176,8 +176,8 @@ _deps/glfw-build/src/preinstall:
 .PHONY : _deps/glfw-build/src/preinstall
 
 # Recursive "clean" directory target.
-_deps/glfw-build/src/clean: _deps/glfw-build/src/CMakeFiles/update_mappings.dir/clean
 _deps/glfw-build/src/clean: _deps/glfw-build/src/CMakeFiles/glfw.dir/clean
+_deps/glfw-build/src/clean: _deps/glfw-build/src/CMakeFiles/update_mappings.dir/clean
 .PHONY : _deps/glfw-build/src/clean
 
 #=============================================================================
@@ -244,12 +244,12 @@ _deps/json-build/clean:
 CMakeFiles/imgui_impl.dir/all: _deps/glfw-build/src/CMakeFiles/glfw.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui_impl.dir/build.make CMakeFiles/imgui_impl.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui_impl.dir/build.make CMakeFiles/imgui_impl.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=25,26,27,28,29,30,31,32 "Built target imgui_impl"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=41,42,43,44,45,46,47,48 "Built target imgui_impl"
 .PHONY : CMakeFiles/imgui_impl.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/imgui_impl.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 24
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 30
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/imgui_impl.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 0
 .PHONY : CMakeFiles/imgui_impl.dir/rule
@@ -261,7 +261,7 @@ imgui_impl: CMakeFiles/imgui_impl.dir/rule
 # codegen rule for target.
 CMakeFiles/imgui_impl.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/imgui_impl.dir/build.make CMakeFiles/imgui_impl.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=25,26,27,28,29,30,31,32 "Finished codegen for target imgui_impl"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=41,42,43,44,45,46,47,48 "Finished codegen for target imgui_impl"
 .PHONY : CMakeFiles/imgui_impl.dir/codegen
 
 # clean rule for target.
@@ -276,7 +276,7 @@ CMakeFiles/imgui_impl.dir/clean:
 CMakeFiles/nfd.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nfd.dir/build.make CMakeFiles/nfd.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nfd.dir/build.make CMakeFiles/nfd.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=33,34,35 "Built target nfd"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=49,50,51 "Built target nfd"
 .PHONY : CMakeFiles/nfd.dir/all
 
 # Build rule for subdir invocation for target.
@@ -293,7 +293,7 @@ nfd: CMakeFiles/nfd.dir/rule
 # codegen rule for target.
 CMakeFiles/nfd.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nfd.dir/build.make CMakeFiles/nfd.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=33,34,35 "Finished codegen for target nfd"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=49,50,51 "Finished codegen for target nfd"
 .PHONY : CMakeFiles/nfd.dir/codegen
 
 # clean rule for target.
@@ -310,12 +310,12 @@ CMakeFiles/KanaeEngine.dir/all: CMakeFiles/nfd.dir/all
 CMakeFiles/KanaeEngine.dir/all: _deps/glfw-build/src/CMakeFiles/glfw.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=3,4,5,6 "Built target KanaeEngine"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=3,4,5,6,7,8,9,10,11,12,13,14,15,16 "Built target KanaeEngine"
 .PHONY : CMakeFiles/KanaeEngine.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/KanaeEngine.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 31
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 47
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/KanaeEngine.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 0
 .PHONY : CMakeFiles/KanaeEngine.dir/rule
@@ -327,7 +327,7 @@ KanaeEngine: CMakeFiles/KanaeEngine.dir/rule
 # codegen rule for target.
 CMakeFiles/KanaeEngine.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeEngine.dir/build.make CMakeFiles/KanaeEngine.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=3,4,5,6 "Finished codegen for target KanaeEngine"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=3,4,5,6,7,8,9,10,11,12,13,14,15,16 "Finished codegen for target KanaeEngine"
 .PHONY : CMakeFiles/KanaeEngine.dir/codegen
 
 # clean rule for target.
@@ -345,12 +345,12 @@ CMakeFiles/KanaeLauncher.dir/all: CMakeFiles/KanaeEngine.dir/all
 CMakeFiles/KanaeLauncher.dir/all: _deps/glfw-build/src/CMakeFiles/glfw.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeLauncher.dir/build.make CMakeFiles/KanaeLauncher.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeLauncher.dir/build.make CMakeFiles/KanaeLauncher.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=7,8 "Built target KanaeLauncher"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=17,18 "Built target KanaeLauncher"
 .PHONY : CMakeFiles/KanaeLauncher.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/KanaeLauncher.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 33
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 49
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/KanaeLauncher.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 0
 .PHONY : CMakeFiles/KanaeLauncher.dir/rule
@@ -362,7 +362,7 @@ KanaeLauncher: CMakeFiles/KanaeLauncher.dir/rule
 # codegen rule for target.
 CMakeFiles/KanaeLauncher.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/KanaeLauncher.dir/build.make CMakeFiles/KanaeLauncher.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=7,8 "Finished codegen for target KanaeLauncher"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=17,18 "Finished codegen for target KanaeLauncher"
 .PHONY : CMakeFiles/KanaeLauncher.dir/codegen
 
 # clean rule for target.
@@ -403,13 +403,45 @@ _deps/glfw-build/CMakeFiles/uninstall.dir/clean:
 .PHONY : _deps/glfw-build/CMakeFiles/uninstall.dir/clean
 
 #=============================================================================
+# Target rules for target _deps/glfw-build/src/CMakeFiles/glfw.dir
+
+# All Build rule for target.
+_deps/glfw-build/src/CMakeFiles/glfw.dir/all:
+	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/depend
+	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40 "Built target glfw"
+.PHONY : _deps/glfw-build/src/CMakeFiles/glfw.dir/all
+
+# Build rule for subdir invocation for target.
+_deps/glfw-build/src/CMakeFiles/glfw.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 22
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/glfw-build/src/CMakeFiles/glfw.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 0
+.PHONY : _deps/glfw-build/src/CMakeFiles/glfw.dir/rule
+
+# Convenience name for target.
+glfw: _deps/glfw-build/src/CMakeFiles/glfw.dir/rule
+.PHONY : glfw
+
+# codegen rule for target.
+_deps/glfw-build/src/CMakeFiles/glfw.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40 "Finished codegen for target glfw"
+.PHONY : _deps/glfw-build/src/CMakeFiles/glfw.dir/codegen
+
+# clean rule for target.
+_deps/glfw-build/src/CMakeFiles/glfw.dir/clean:
+	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/clean
+.PHONY : _deps/glfw-build/src/CMakeFiles/glfw.dir/clean
+
+#=============================================================================
 # Target rules for target _deps/glfw-build/src/CMakeFiles/update_mappings.dir
 
 # All Build rule for target.
 _deps/glfw-build/src/CMakeFiles/update_mappings.dir/all:
 	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build.make _deps/glfw-build/src/CMakeFiles/update_mappings.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build.make _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=36 "Built target update_mappings"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=52 "Built target update_mappings"
 .PHONY : _deps/glfw-build/src/CMakeFiles/update_mappings.dir/all
 
 # Build rule for subdir invocation for target.
@@ -426,45 +458,13 @@ update_mappings: _deps/glfw-build/src/CMakeFiles/update_mappings.dir/rule
 # codegen rule for target.
 _deps/glfw-build/src/CMakeFiles/update_mappings.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build.make _deps/glfw-build/src/CMakeFiles/update_mappings.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=36 "Finished codegen for target update_mappings"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=52 "Finished codegen for target update_mappings"
 .PHONY : _deps/glfw-build/src/CMakeFiles/update_mappings.dir/codegen
 
 # clean rule for target.
 _deps/glfw-build/src/CMakeFiles/update_mappings.dir/clean:
 	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/update_mappings.dir/build.make _deps/glfw-build/src/CMakeFiles/update_mappings.dir/clean
 .PHONY : _deps/glfw-build/src/CMakeFiles/update_mappings.dir/clean
-
-#=============================================================================
-# Target rules for target _deps/glfw-build/src/CMakeFiles/glfw.dir
-
-# All Build rule for target.
-_deps/glfw-build/src/CMakeFiles/glfw.dir/all:
-	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/depend
-	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24 "Built target glfw"
-.PHONY : _deps/glfw-build/src/CMakeFiles/glfw.dir/all
-
-# Build rule for subdir invocation for target.
-_deps/glfw-build/src/CMakeFiles/glfw.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 16
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/glfw-build/src/CMakeFiles/glfw.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 0
-.PHONY : _deps/glfw-build/src/CMakeFiles/glfw.dir/rule
-
-# Convenience name for target.
-glfw: _deps/glfw-build/src/CMakeFiles/glfw.dir/rule
-.PHONY : glfw
-
-# codegen rule for target.
-_deps/glfw-build/src/CMakeFiles/glfw.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles --progress-num=9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24 "Finished codegen for target glfw"
-.PHONY : _deps/glfw-build/src/CMakeFiles/glfw.dir/codegen
-
-# clean rule for target.
-_deps/glfw-build/src/CMakeFiles/glfw.dir/clean:
-	$(MAKE) $(MAKESILENT) -f _deps/glfw-build/src/CMakeFiles/glfw.dir/build.make _deps/glfw-build/src/CMakeFiles/glfw.dir/clean
-.PHONY : _deps/glfw-build/src/CMakeFiles/glfw.dir/clean
 
 #=============================================================================
 # Target rules for target Examples/BasicScene/CMakeFiles/BasicScene.dir
@@ -481,7 +481,7 @@ Examples/BasicScene/CMakeFiles/BasicScene.dir/all: _deps/glfw-build/src/CMakeFil
 
 # Build rule for subdir invocation for target.
 Examples/BasicScene/CMakeFiles/BasicScene.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 33
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 49
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Examples/BasicScene/CMakeFiles/BasicScene.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/malexander/Documents/KanaeGameEngine/build/CMakeFiles 0
 .PHONY : Examples/BasicScene/CMakeFiles/BasicScene.dir/rule

@@ -48,17 +48,9 @@ public:
     const char* getTypeName() const override { return "CameraComponent"; }
 
 protected:
-    void updateProjection() {
-        projectionMatrix = glm::perspective(glm::radians(fieldOfView), aspectRatio, nearPlane, farPlane);
-    }
-
-    void updateView() {
-        if (auto transform = getEntity()->getTransform()) {
-            const auto& position = transform->getPosition();
-            const auto& rotation = transform->getRotation();
-            viewMatrix = glm::lookAt(position, position + glm::vec3(0.0f, 0.0f, -1.0f), glm::vec3(0.0f, 1.0f, 0.0f));
-        }
-    }
+    void updateProjection();
+    void updateView();
+    void updateFrustumPlanes();
 
 private:
     float fieldOfView = 45.0f;

@@ -12,7 +12,7 @@ endif()
 
 # Options
 option(BUILD_SHARED_LIBS "Build shared libraries" OFF)
-option(KANAE_BUILD_EXAMPLES "Build example projects" ON)
+option(KANAE_BUILD_EXAMPLES "Build example projects" OFF)
 
 # Dependencies
 include(FetchContent)
@@ -27,15 +27,21 @@ set(JSON_BuildTests OFF CACHE INTERNAL "")
 set(JSON_Install OFF CACHE INTERNAL "")
 FetchContent_MakeAvailable(json)
 
-# GLFW for window management
+# Find Vulkan first
+find_package(Vulkan REQUIRED)
+
+# GLFW for window management with Vulkan support
 FetchContent_Declare(
     glfw
     GIT_REPOSITORY https://github.com/glfw/glfw.git
-    GIT_TAG 3.3.8
+    GIT_TAG 3.4
 )
+
+# Configure GLFW build options
 set(GLFW_BUILD_DOCS OFF CACHE BOOL "" FORCE)
 set(GLFW_BUILD_TESTS OFF CACHE BOOL "" FORCE)
 set(GLFW_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+
 FetchContent_MakeAvailable(glfw)
 
 # GLM for math operations
@@ -62,8 +68,7 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(nativefiledialog)
 
-# Find Vulkan
-find_package(Vulkan REQUIRED)
+# Vulkan was already found above
 
 # Create ImGui implementation library
 add_library(imgui_impl STATIC
@@ -100,7 +105,17 @@ target_link_libraries(nfd PRIVATE
 add_library(KanaeEngine STATIC
     CoreEngine/Graphics/VulkanContext.cpp
     CoreEngine/Graphics/GraphicsDevice.cpp
+    CoreEngine/Graphics/Material.cpp
+    CoreEngine/Graphics/VulkanMesh.cpp
+    CoreEngine/Graphics/PrimitiveMeshGenerator.cpp
     CoreEngine/Launcher/Launcher.cpp
+    CoreEngine/Scene/Scene.cpp
+    CoreEngine/Scene/Entity.cpp
+    CoreEngine/Scene/Components/Transform.cpp
+    CoreEngine/Scene/Components/MeshComponent.cpp
+    CoreEngine/Scene/Components/CameraComponent.cpp
+    CoreEngine/Scene/Components/LightComponent.cpp
+    CoreEngine/UI/EditorUI.cpp
 )
 target_include_directories(KanaeEngine PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}
@@ -126,4 +141,4 @@ target_link_libraries(KanaeLauncher PRIVATE
 # Build examples
 if(KANAE_BUILD_EXAMPLES)
     add_subdirectory(Examples)
-endif() 
+endif()

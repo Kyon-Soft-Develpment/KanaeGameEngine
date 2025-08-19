@@ -8,18 +8,19 @@ namespace Kanae {
 
 class MeshComponent : public Component {
 public:
-    explicit MeshComponent(Entity* owner);
-    ~MeshComponent() override;
+    MeshComponent() = default;
+    ~MeshComponent() override = default;
 
     void initialize() override;
     void update(float deltaTime) override;
     void render() override;
+    void cleanup() override;
 
-    void setMesh(std::shared_ptr<Mesh> mesh) { m_mesh = mesh; }
-    void setMaterial(std::shared_ptr<Material> material) { m_material = material; }
+    void setMesh(std::shared_ptr<Mesh> mesh);
+    void setMaterial(std::shared_ptr<Material> material);
 
-    Mesh* getMesh() const { return m_mesh.get(); }
-    Material* getMaterial() const { return m_material.get(); }
+    Mesh* getMesh() const;
+    Material* getMaterial() const;
 
     bool castShadows() const { return m_castShadows; }
     void setCastShadows(bool cast) { m_castShadows = cast; }

@@ -3,6 +3,26 @@
 
 CMakeFiles/KanaeLauncher.dir/CoreEngine/Launcher/main.cpp.o
  /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Launcher/main.cpp
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_rsize_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/limits.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrcheck.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/OpenGLAvailability.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/gl.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/gltypes.h
@@ -822,26 +842,6 @@ CMakeFiles/KanaeLauncher.dir/CoreEngine/Launcher/main.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/xlocale/_time.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/xlocale/_wchar.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/xlocale/_wctype.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_arg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_max_align_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_null.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_nullptr_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_offsetof.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_rsize_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_size_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_wchar_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stddef.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h
  /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Graphics/VulkanContext.h
  /Users/malexander/Documents/KanaeGameEngine/CoreEngine/Launcher/Launcher.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/include/GLFW/glfw3.h

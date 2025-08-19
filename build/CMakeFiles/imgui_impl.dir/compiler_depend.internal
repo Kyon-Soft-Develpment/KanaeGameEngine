@@ -3,6 +3,29 @@
 
 CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/backends/imgui_impl_glfw.cpp
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_rsize_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/float.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/limits.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrauth.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrcheck.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdbool.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Headers/ATS.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Headers/ATSDefines.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Headers/ATSFont.h
@@ -26,6 +49,7 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/HIServices.framework/Headers/AXUIElement.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/HIServices.framework/Headers/AXValue.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/HIServices.framework/Headers/AXValueConstants.h
+ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/HIServices.framework/Headers/AXWebConstants.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/HIServices.framework/Headers/Accessibility.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/HIServices.framework/Headers/HIServices.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/HIServices.framework/Headers/HIShape.h
@@ -153,7 +177,6 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFScanner.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFStream.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFString.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFWrappedObject.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPSConverter.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPath.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPattern.h
@@ -834,29 +857,6 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/xpc/rich_error.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/xpc/session.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/xpc/xpc.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_arg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_max_align_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_null.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_nullptr_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_offsetof.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_rsize_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_size_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_wchar_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/float.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrauth.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdbool.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stddef.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/include/GLFW/glfw3.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/glfw-src/include/GLFW/glfw3native.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/backends/imgui_impl_glfw.h
@@ -865,18 +865,36 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o
 
 CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_vulkan.cpp.o
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/backends/imgui_impl_vulkan.cpp
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_rsize_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/float.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrcheck.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityVersions.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_abort.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_assert.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_bounds.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_ctermid.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_printf.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_static_assert.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdlib.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_string.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_strings.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types.h
@@ -886,12 +904,7 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_vulkan.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types/_uint64_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types/_uint8_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_types/_uintmax_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/alloca.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/_endian.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/_mcontext.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/_types.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/endian.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/signal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/arm/types.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/assert.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config
@@ -905,90 +918,38 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_vulkan.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stddef.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stdio.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/stdlib.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/string.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/float.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/libkern/_OSByteOrder.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/libkern/arm/_OSByteOrder.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/mach/arm/_structs.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/mach/machine/_structs.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/machine/_endian.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/machine/_mcontext.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/machine/_types.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/machine/endian.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/machine/signal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/machine/types.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_malloc_type.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/malloc/_ptrcheck.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stddef.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdio.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/stdlib.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/string.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/__endian.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_endian.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_posix_availability.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_attr_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_pthread/_pthread_types.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_symbol_aliasing.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_ct_rune_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_dev_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_errno_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_id_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int16_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int32_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int64_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_int8_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_intptr_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_mode_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_null.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_off_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_pid_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_rsize_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_rune_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_seek_set.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_sigaltstack.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_sigset_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_size_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_ssize_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_timeval.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int16_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int32_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int64_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int8_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_ucontext.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_uid_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_uintptr_t.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_va_list.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/_types/_wchar_t.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/appleapiopts.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/resource.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/signal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h
- /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_arg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_max_align_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_null.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_nullptr_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_offsetof.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_rsize_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_size_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_wchar_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/float.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stddef.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/backends/imgui_impl_vulkan.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imconfig.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui.h
@@ -1010,6 +971,26 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/backends/imgui_impl_vulkan.cpp.o
 
 CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui.cpp.o
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui.cpp
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/float.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/limits.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrcheck.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h
@@ -1237,26 +1218,6 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/syslimits.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_arg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_max_align_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_null.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_nullptr_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_offsetof.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_size_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_wchar_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/float.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stddef.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imconfig.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui_internal.h
@@ -1264,6 +1225,27 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui.cpp.o
 
 CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_demo.cpp.o
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui_demo.cpp
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/float.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/inttypes.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/limits.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrcheck.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h
@@ -1498,32 +1480,31 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_demo.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/syslimits.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_arg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_max_align_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_null.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_nullptr_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_offsetof.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_size_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_wchar_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/float.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/inttypes.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stddef.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imconfig.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui.h
 
 CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_draw.cpp.o
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui_draw.cpp
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/float.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/limits.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrcheck.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h
@@ -1750,26 +1731,6 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_draw.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/syslimits.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_arg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_max_align_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_null.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_nullptr_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_offsetof.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_size_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_wchar_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/float.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stddef.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imconfig.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui_internal.h
@@ -1779,6 +1740,26 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_draw.cpp.o
 
 CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_tables.cpp.o
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui_tables.cpp
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/float.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/limits.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrcheck.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h
@@ -2005,26 +1986,6 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_tables.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/syslimits.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_arg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_max_align_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_null.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_nullptr_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_offsetof.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_size_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_wchar_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/float.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stddef.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imconfig.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui_internal.h
@@ -2032,6 +1993,26 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_tables.cpp.o
 
 CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_widgets.cpp.o
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui_widgets.cpp
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg___va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_arg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_copy.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stdarg_va_list.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_header_macro.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_max_align_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_null.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_nullptr_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_offsetof.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_size_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/__stddef_wchar_t.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/float.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/limits.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/ptrcheck.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdarg.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stddef.h
+ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/stdint.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/Availability.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternal.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/AvailabilityInternalLegacy.h
@@ -2258,26 +2239,6 @@ CMakeFiles/imgui_impl.dir/_deps/imgui-src/imgui_widgets.cpp.o
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/stdio.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/syslimits.h
  /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/wait.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___gnuc_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg___va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_arg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_copy.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stdarg_va_list.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_header_macro.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_max_align_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_null.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_nullptr_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_offsetof.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_ptrdiff_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_size_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/__stddef_wchar_t.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/float.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stddef.h
- /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdint.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imconfig.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui.h
  /Users/malexander/Documents/KanaeGameEngine/build/_deps/imgui-src/imgui_internal.h

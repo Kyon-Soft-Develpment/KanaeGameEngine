@@ -25,7 +25,6 @@ struct SubMesh {
     glm::mat4 transform = glm::mat4(1.0f);
 };
 
-public 
 class Mesh {
 public:
     Mesh() = default;
