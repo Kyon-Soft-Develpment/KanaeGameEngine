@@ -1,0 +1,17 @@
+[
+    {
+        "created_date": "Tue Aug 19 22:25:25 2025",
+        "description": "codename solaris",
+        "engine_version": "0.5.0",
+        "features": [
+            "rendering3d",
+            "physics",
+            "audio",
+            "scripting",
+            "animation"
+        ],
+        "last_modified": "Tue Aug 19 22:25:25 2025",
+        "name": "solaris",
+        "path": "C:\\Users\\neoda\\Documents\\KanaeGameEngine\\build\\Release/Projects/solaris"
+    }
+]

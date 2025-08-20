@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/Users/malexander/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/cmake_install.cmake"
+		"C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

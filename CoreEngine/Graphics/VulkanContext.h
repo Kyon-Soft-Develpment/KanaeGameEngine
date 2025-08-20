@@ -14,9 +14,15 @@ public:
     ~VulkanContext() = default;
 
     void initialize(const std::string& windowTitle);
+    void initialize(const std::string& windowTitle, GLFWwindow* existingWindow);
     void cleanup();
     bool shouldClose() const;
     void pollEvents();
+    
+    // Window management
+    void setWindowModeCallback();
+    static void windowResizeCallback(GLFWwindow* window, int width, int height);
+    void handleWindowResize(int width, int height);
     
     // Frame rendering methods
     bool beginFrame();
@@ -47,8 +53,12 @@ public:
     // Command buffer helpers
     VkCommandBuffer beginSingleTimeCommands();
     void endSingleTimeCommands(VkCommandBuffer commandBuffer);
+    
+    // Memory management
+    uint32_t findMemoryType(uint32_t typeFilter, VkMemoryPropertyFlags properties);
 
 private:
+    void initializeVulkan(const std::string& windowTitle);
     void createSwapchain();
     void createImageViews();
     void createRenderPass();
@@ -60,6 +70,7 @@ private:
     void createDescriptorPool();
     
     GLFWwindow* window = nullptr;
+    bool ownsWindow = false;
     VkInstance instance = VK_NULL_HANDLE;
     VkPhysicalDevice physicalDevice = VK_NULL_HANDLE;
     VkDevice device = VK_NULL_HANDLE;
@@ -87,6 +98,7 @@ private:
     std::vector<VkSemaphore> imageAvailableSemaphores;
     std::vector<VkSemaphore> renderFinishedSemaphores;
     std::vector<VkFence> inFlightFences;
+    std::vector<VkFence> imagesInFlight;
     
     // Descriptor pool
     VkDescriptorPool descriptorPool = VK_NULL_HANDLE;

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\8913f0fc74251811d859f5981d6a524f\json-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\8913f0fc74251811d859f5981d6a524f\json-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\8913f0fc74251811d859f5981d6a524f\json-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\8913f0fc74251811d859f5981d6a524f\json-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\8913f0fc74251811d859f5981d6a524f\json-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\8913f0fc74251811d859f5981d6a524f\json-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\8913f0fc74251811d859f5981d6a524f\json-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\8913f0fc74251811d859f5981d6a524f\json-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\6a97c162701de1c2ba1c36414f615b02\json-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\922a803c6c655853746fadf5cfbd230a\json-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\json-subbuild\CMakeFiles\json-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D47FC129-309D-3990-88B9-C9485A82A73F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

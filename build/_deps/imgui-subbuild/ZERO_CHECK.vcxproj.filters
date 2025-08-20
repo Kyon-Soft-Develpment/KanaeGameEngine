@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\imgui-subbuild\CMakeFiles\c6e250dcf269c416bf57076f5ac53367\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B0501665-8431-3BA6-A291-132E62BB664F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

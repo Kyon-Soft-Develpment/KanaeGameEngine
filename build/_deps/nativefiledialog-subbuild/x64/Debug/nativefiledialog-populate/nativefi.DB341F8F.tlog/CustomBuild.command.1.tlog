@@ -1,0 +1,150 @@
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\383CBDB591AAD2685DE1EAC38BBD4559\NATIVEFILEDIALOG-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/tmp/nativefiledialog-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/src/nativefiledialog-populate-stamp/Debug/nativefiledialog-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\383CBDB591AAD2685DE1EAC38BBD4559\NATIVEFILEDIALOG-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\neoda\Documents\KanaeGameEngine\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/tmp/nativefiledialog-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/src/nativefiledialog-populate-stamp/Debug/nativefiledialog-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\383CBDB591AAD2685DE1EAC38BBD4559\NATIVEFILEDIALOG-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\nativefiledialog-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/tmp/nativefiledialog-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\383CBDB591AAD2685DE1EAC38BBD4559\NATIVEFILEDIALOG-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/src/nativefiledialog-populate-stamp/Debug/nativefiledialog-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\383CBDB591AAD2685DE1EAC38BBD4559\NATIVEFILEDIALOG-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\nativefiledialog-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/src/nativefiledialog-populate-stamp/Debug/nativefiledialog-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\383CBDB591AAD2685DE1EAC38BBD4559\NATIVEFILEDIALOG-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\nativefiledialog-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/src/nativefiledialog-populate-stamp/Debug/nativefiledialog-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\383CBDB591AAD2685DE1EAC38BBD4559\NATIVEFILEDIALOG-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\nativefiledialog-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/src/nativefiledialog-populate-stamp/Debug/nativefiledialog-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\383CBDB591AAD2685DE1EAC38BBD4559\NATIVEFILEDIALOG-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\neoda\Documents\KanaeGameEngine\build\_deps\nativefiledialog-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/src/nativefiledialog-populate-stamp/Debug/nativefiledialog-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\B9B5812FA6466EA41EE2ABEB15E10809\NATIVEFILEDIALOG-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/CMakeFiles/Debug/nativefiledialog-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/nativefiledialog-populate-prefix/src/nativefiledialog-populate-stamp/Debug/nativefiledialog-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKEFILES\479CBAF04E87568E99779126706A2257\NATIVEFILEDIALOG-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild -BC:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild --check-stamp-file C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

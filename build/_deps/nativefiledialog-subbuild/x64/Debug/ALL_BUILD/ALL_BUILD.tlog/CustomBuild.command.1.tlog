@@ -1,0 +1,10 @@
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\NATIVEFILEDIALOG-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild -BC:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild --check-stamp-file C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/nativefiledialog-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

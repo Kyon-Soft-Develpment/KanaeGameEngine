@@ -1,12 +1,12 @@
 #pragma once
 
 #include "Component.h"
+#include "../../Graphics/CubeMap.h"
 #include <glm/glm.hpp>
 #include <memory>
+#include <vector>
 
 namespace Kanae {
-
-class CubeMap;
 
 class ReflectionProbeComponent : public Component {
 public:

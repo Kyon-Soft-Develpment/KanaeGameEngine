@@ -1,0 +1,10 @@
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\CMAKEFILES\F850177DC7C2A0D7BA110CED249C3EDE\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/neoda/Documents/KanaeGameEngine -BC:/Users/neoda/Documents/KanaeGameEngine/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/neoda/Documents/KanaeGameEngine/build/KanaeGameEngine.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

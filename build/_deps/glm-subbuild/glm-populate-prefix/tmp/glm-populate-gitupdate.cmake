@@ -15,8 +15,8 @@ endif()
 function(do_fetch)
   message(VERBOSE "Fetching latest from the remote origin")
   execute_process(
-    COMMAND "/opt/homebrew/bin/git" --git-dir=.git fetch --tags --force "origin"
-    WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+    COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git fetch --tags --force "origin"
+    WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
     COMMAND_ERROR_IS_FATAL LAST
     ${maybe_show_command}
   )
@@ -24,8 +24,8 @@ endfunction()
 
 function(get_hash_for_ref ref out_var err_var)
   execute_process(
-    COMMAND "/opt/homebrew/bin/git" --git-dir=.git rev-parse "${ref}^0"
-    WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+    COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git rev-parse "${ref}^0"
+    WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
     RESULT_VARIABLE error_code
     OUTPUT_VARIABLE ref_hash
     ERROR_VARIABLE error_msg
@@ -49,8 +49,8 @@ if("${can_fetch}" STREQUAL "")
 endif()
 
 execute_process(
-  COMMAND "/opt/homebrew/bin/git" --git-dir=.git show-ref "0.9.9.8"
-  WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+  COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git show-ref "1.0.1"
+  WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
   OUTPUT_VARIABLE show_ref_output
 )
 if(show_ref_output MATCHES "^[a-z0-9]+[ \\t]+refs/remotes/")
@@ -59,7 +59,7 @@ if(show_ref_output MATCHES "^[a-z0-9]+[ \\t]+refs/remotes/")
   if(can_fetch)
     do_fetch()
   endif()
-  set(checkout_name "0.9.9.8")
+  set(checkout_name "1.0.1")
 
 elseif(show_ref_output MATCHES "^[a-z0-9]+[ \\t]+refs/tags/")
   # Given a tag name that we already know about. We don't know if the tag we
@@ -68,16 +68,16 @@ elseif(show_ref_output MATCHES "^[a-z0-9]+[ \\t]+refs/tags/")
   # same commit as the tag we hold locally, don't do a fetch and assume the tag
   # hasn't moved on the remote.
   # FIXME: We should provide an option to always fetch for this case
-  get_hash_for_ref("0.9.9.8" tag_sha error_msg)
+  get_hash_for_ref("1.0.1" tag_sha error_msg)
   if(tag_sha STREQUAL head_sha)
-    message(VERBOSE "Already at requested tag: 0.9.9.8")
+    message(VERBOSE "Already at requested tag: 1.0.1")
     return()
   endif()
 
   if(can_fetch)
     do_fetch()
   endif()
-  set(checkout_name "0.9.9.8")
+  set(checkout_name "1.0.1")
 
 elseif(show_ref_output MATCHES "^[a-z0-9]+[ \\t]+refs/heads/")
   # Given a branch name without any remote and we already have a branch by that
@@ -88,10 +88,10 @@ elseif(show_ref_output MATCHES "^[a-z0-9]+[ \\t]+refs/heads/")
   if(can_fetch)
     do_fetch()
   endif()
-  set(checkout_name "origin/0.9.9.8")
+  set(checkout_name "origin/1.0.1")
 
 else()
-  get_hash_for_ref("0.9.9.8" tag_sha error_msg)
+  get_hash_for_ref("1.0.1" tag_sha error_msg)
   if(tag_sha STREQUAL head_sha)
     # Have the right commit checked out already
     message(VERBOSE "Already at requested ref: ${tag_sha}")
@@ -101,7 +101,7 @@ else()
     # We don't know about this ref yet, so we have no choice but to fetch.
     if(NOT can_fetch)
       message(FATAL_ERROR
-        "Requested git ref \"0.9.9.8\" is not present locally, and not "
+        "Requested git ref \"1.0.1\" is not present locally, and not "
         "allowed to contact remote due to UPDATE_DISCONNECTED setting."
       )
     endif()
@@ -113,13 +113,13 @@ else()
       message(DEBUG "${error_msg}")
     endif()
     do_fetch()
-    set(checkout_name "0.9.9.8")
+    set(checkout_name "1.0.1")
 
   else()
     # We have the commit, so we know we were asked to find a commit hash
     # (otherwise it would have been handled further above), but we don't
     # have that commit checked out yet. We don't need to fetch from the remote.
-    set(checkout_name "0.9.9.8")
+    set(checkout_name "1.0.1")
     if(NOT error_msg STREQUAL "")
       message(WARNING "${error_msg}")
     endif()
@@ -138,8 +138,8 @@ if(git_update_strategy MATCHES "^REBASE(_CHECKOUT)?$")
   # We can't if we aren't already on a branch and we shouldn't if that local
   # branch isn't tracking the one we want to checkout.
   execute_process(
-    COMMAND "/opt/homebrew/bin/git" --git-dir=.git symbolic-ref -q HEAD
-    WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+    COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git symbolic-ref -q HEAD
+    WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
     OUTPUT_VARIABLE current_branch
     OUTPUT_STRIP_TRAILING_WHITESPACE
     # Don't test for an error. If this isn't a branch, we get a non-zero error
@@ -154,8 +154,8 @@ if(git_update_strategy MATCHES "^REBASE(_CHECKOUT)?$")
 
   else()
     execute_process(
-      COMMAND "/opt/homebrew/bin/git" --git-dir=.git for-each-ref "--format=%(upstream:short)" "${current_branch}"
-      WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+      COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git for-each-ref "--format=%(upstream:short)" "${current_branch}"
+      WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
       OUTPUT_VARIABLE upstream_branch
       OUTPUT_STRIP_TRAILING_WHITESPACE
       COMMAND_ERROR_IS_FATAL ANY  # There is no error if no upstream is set
@@ -177,8 +177,8 @@ endif()
 
 # Check if stash is needed
 execute_process(
-  COMMAND "/opt/homebrew/bin/git" --git-dir=.git status --porcelain
-  WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+  COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git status --porcelain
+  WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
   RESULT_VARIABLE error_code
   OUTPUT_VARIABLE repo_status
 )
@@ -191,8 +191,8 @@ string(LENGTH "${repo_status}" need_stash)
 # rebase or checkout without losing those changes permanently
 if(need_stash)
   execute_process(
-    COMMAND "/opt/homebrew/bin/git" --git-dir=.git stash save --quiet;--include-untracked
-    WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+    COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git stash save --quiet;--include-untracked
+    WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
     COMMAND_ERROR_IS_FATAL ANY
     ${maybe_show_command}
   )
@@ -200,15 +200,15 @@ endif()
 
 if(git_update_strategy STREQUAL "CHECKOUT")
   execute_process(
-    COMMAND "/opt/homebrew/bin/git" --git-dir=.git checkout "${checkout_name}"
-    WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+    COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git checkout "${checkout_name}"
+    WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
     COMMAND_ERROR_IS_FATAL ANY
     ${maybe_show_command}
   )
 else()
   execute_process(
-    COMMAND "/opt/homebrew/bin/git" --git-dir=.git rebase "${checkout_name}"
-    WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+    COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git rebase "${checkout_name}"
+    WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
     RESULT_VARIABLE error_code
     OUTPUT_VARIABLE rebase_output
     ERROR_VARIABLE  rebase_output
@@ -216,8 +216,8 @@ else()
   if(error_code)
     # Rebase failed, undo the rebase attempt before continuing
     execute_process(
-      COMMAND "/opt/homebrew/bin/git" --git-dir=.git rebase --abort
-      WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+      COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git rebase --abort
+      WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
       ${maybe_show_command}
     )
 
@@ -225,12 +225,12 @@ else()
       # Not allowed to do a checkout as a fallback, so cannot proceed
       if(need_stash)
         execute_process(
-          COMMAND "/opt/homebrew/bin/git" --git-dir=.git stash pop --index --quiet
-          WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+          COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git stash pop --index --quiet
+          WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
           ${maybe_show_command}
           )
       endif()
-      message(FATAL_ERROR "\nFailed to rebase in: '/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src'."
+      message(FATAL_ERROR "\nFailed to rebase in: 'C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src'."
                           "\nOutput from the attempted rebase follows:"
                           "\n${rebase_output}"
                           "\n\nYou will have to resolve the conflicts manually")
@@ -248,17 +248,17 @@ else()
     message(WARNING "Rebase failed, output has been saved to ${error_log_file}"
                     "\nFalling back to checkout, previous commit tagged as ${tag_name}")
     execute_process(
-      COMMAND "/opt/homebrew/bin/git" --git-dir=.git tag -a
+      COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git tag -a
               -m "ExternalProject attempting to move from here to ${checkout_name}"
               ${tag_name}
-      WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+      WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
       COMMAND_ERROR_IS_FATAL ANY
       ${maybe_show_command}
     )
 
     execute_process(
-      COMMAND "/opt/homebrew/bin/git" --git-dir=.git checkout "${checkout_name}"
-      WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+      COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git checkout "${checkout_name}"
+      WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
       COMMAND_ERROR_IS_FATAL ANY
       ${maybe_show_command}
     )
@@ -268,37 +268,37 @@ endif()
 if(need_stash)
   # Put back the stashed changes
   execute_process(
-    COMMAND "/opt/homebrew/bin/git" --git-dir=.git stash pop --index --quiet
-    WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+    COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git stash pop --index --quiet
+    WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
     )
   if(error_code)
     # Stash pop --index failed: Try again dropping the index
     execute_process(
-      COMMAND "/opt/homebrew/bin/git" --git-dir=.git reset --hard --quiet
-      WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+      COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git reset --hard --quiet
+      WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
       ${maybe_show_command}
     )
     execute_process(
-      COMMAND "/opt/homebrew/bin/git" --git-dir=.git stash pop --quiet
-      WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+      COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git stash pop --quiet
+      WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
       RESULT_VARIABLE error_code
       ${maybe_show_command}
     )
     if(error_code)
       # Stash pop failed: Restore previous state.
       execute_process(
-        COMMAND "/opt/homebrew/bin/git" --git-dir=.git reset --hard --quiet ${head_sha}
-        WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+        COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git reset --hard --quiet ${head_sha}
+        WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
         ${maybe_show_command}
       )
       execute_process(
-        COMMAND "/opt/homebrew/bin/git" --git-dir=.git stash pop --index --quiet
-        WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+        COMMAND "C:/Program Files/Git/mingw64/bin/git.exe" --git-dir=.git stash pop --index --quiet
+        WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
         ${maybe_show_command}
       )
-      message(FATAL_ERROR "\nFailed to unstash changes in: '/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src'."
+      message(FATAL_ERROR "\nFailed to unstash changes in: 'C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src'."
                           "\nYou will have to resolve the conflicts manually")
     endif()
   endif()
@@ -307,10 +307,10 @@ endif()
 set(init_submodules "TRUE")
 if(init_submodules)
   execute_process(
-    COMMAND "/opt/homebrew/bin/git"
+    COMMAND "C:/Program Files/Git/mingw64/bin/git.exe"
             --git-dir=.git 
             submodule update --recursive --init 
-    WORKING_DIRECTORY "/Users/malexander/Documents/KanaeGameEngine/build/_deps/glm-src"
+    WORKING_DIRECTORY "C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/glm-src"
     COMMAND_ERROR_IS_FATAL ANY
     ${maybe_show_command}
   )

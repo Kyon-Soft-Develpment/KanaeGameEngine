@@ -21,7 +21,22 @@ void VulkanContext::initialize(const std::string& windowTitle) {
         glfwTerminate();
         throw std::runtime_error("Failed to create window");
     }
+    
+    ownsWindow = true;
+    initializeVulkan(windowTitle);
+}
 
+void VulkanContext::initialize(const std::string& windowTitle, GLFWwindow* existingWindow) {
+    if (!existingWindow) {
+        throw std::runtime_error("Existing window cannot be null");
+    }
+    
+    window = existingWindow;
+    ownsWindow = false;
+    initializeVulkan(windowTitle);
+}
+
+void VulkanContext::initializeVulkan(const std::string& windowTitle) {
     // Create Vulkan instance
     VkApplicationInfo appInfo{};
     appInfo.sType = VK_STRUCTURE_TYPE_APPLICATION_INFO;
@@ -241,6 +256,7 @@ void VulkanContext::initialize(const std::string& windowTitle) {
     createCommandBuffers();
     createSyncObjects();
     createDescriptorPool();
+    setWindowModeCallback();
 }
 
 void VulkanContext::cleanup() {
@@ -248,9 +264,11 @@ void VulkanContext::cleanup() {
     
     cleanupSwapchain();
     
-    for (size_t i = 0; i < MAX_FRAMES_IN_FLIGHT; i++) {
+    for (size_t i = 0; i < renderFinishedSemaphores.size(); i++) {
         vkDestroySemaphore(device, renderFinishedSemaphores[i], nullptr);
         vkDestroySemaphore(device, imageAvailableSemaphores[i], nullptr);
+    }
+    for (size_t i = 0; i < inFlightFences.size(); i++) {
         vkDestroyFence(device, inFlightFences[i], nullptr);
     }
     
@@ -266,10 +284,10 @@ void VulkanContext::cleanup() {
     if (instance != VK_NULL_HANDLE) {
         vkDestroyInstance(instance, nullptr);
     }
-    if (window != nullptr) {
+    if (window != nullptr && ownsWindow) {
         glfwDestroyWindow(window);
+        glfwTerminate();
     }
-    glfwTerminate();
 }
 
 bool VulkanContext::shouldClose() const {
@@ -292,6 +310,13 @@ bool VulkanContext::beginFrame() {
     } else if (result != VK_SUCCESS && result != VK_SUBOPTIMAL_KHR) {
         throw std::runtime_error("Failed to acquire swap chain image!");
     }
+
+    // Check if a previous frame is using this image (i.e. there is its fence to wait on)
+    if (imagesInFlight[imageIndex] != VK_NULL_HANDLE) {
+        vkWaitForFences(device, 1, &imagesInFlight[imageIndex], VK_TRUE, UINT64_MAX);
+    }
+    // Mark the image as now being in use by this frame
+    imagesInFlight[imageIndex] = inFlightFences[currentFrame];
 
     vkResetFences(device, 1, &inFlightFences[currentFrame]);
     vkResetCommandBuffer(commandBuffers[currentFrame], 0);
@@ -344,7 +369,7 @@ void VulkanContext::endFrame() {
     submitInfo.commandBufferCount = 1;
     submitInfo.pCommandBuffers = &commandBuffers[currentFrame];
 
-    VkSemaphore signalSemaphores[] = {renderFinishedSemaphores[currentFrame]};
+    VkSemaphore signalSemaphores[] = {renderFinishedSemaphores[imageIndex]};
     submitInfo.signalSemaphoreCount = 1;
     submitInfo.pSignalSemaphores = signalSemaphores;
 
@@ -583,9 +608,12 @@ void VulkanContext::createCommandBuffers() {
 }
 
 void VulkanContext::createSyncObjects() {
-    imageAvailableSemaphores.resize(MAX_FRAMES_IN_FLIGHT);
-    renderFinishedSemaphores.resize(MAX_FRAMES_IN_FLIGHT);
+    size_t imageCount = swapchainImages.size();
+    
+    imageAvailableSemaphores.resize(imageCount);
+    renderFinishedSemaphores.resize(imageCount);
     inFlightFences.resize(MAX_FRAMES_IN_FLIGHT);
+    imagesInFlight.resize(imageCount, VK_NULL_HANDLE);
 
     VkSemaphoreCreateInfo semaphoreInfo{};
     semaphoreInfo.sType = VK_STRUCTURE_TYPE_SEMAPHORE_CREATE_INFO;
@@ -594,11 +622,18 @@ void VulkanContext::createSyncObjects() {
     fenceInfo.sType = VK_STRUCTURE_TYPE_FENCE_CREATE_INFO;
     fenceInfo.flags = VK_FENCE_CREATE_SIGNALED_BIT;
 
-    for (size_t i = 0; i < MAX_FRAMES_IN_FLIGHT; i++) {
+    // Create semaphores per swapchain image
+    for (size_t i = 0; i < imageCount; i++) {
         if (vkCreateSemaphore(device, &semaphoreInfo, nullptr, &imageAvailableSemaphores[i]) != VK_SUCCESS ||
-            vkCreateSemaphore(device, &semaphoreInfo, nullptr, &renderFinishedSemaphores[i]) != VK_SUCCESS ||
-            vkCreateFence(device, &fenceInfo, nullptr, &inFlightFences[i]) != VK_SUCCESS) {
-            throw std::runtime_error("Failed to create synchronization objects!");
+            vkCreateSemaphore(device, &semaphoreInfo, nullptr, &renderFinishedSemaphores[i]) != VK_SUCCESS) {
+            throw std::runtime_error("Failed to create synchronization objects for a swapchain image!");
+        }
+    }
+
+    // Create fences per frame in flight
+    for (size_t i = 0; i < MAX_FRAMES_IN_FLIGHT; i++) {
+        if (vkCreateFence(device, &fenceInfo, nullptr, &inFlightFences[i]) != VK_SUCCESS) {
+            throw std::runtime_error("Failed to create synchronization objects for a frame!");
         }
     }
 }
@@ -666,6 +701,58 @@ void VulkanContext::endSingleTimeCommands(VkCommandBuffer commandBuffer) {
     vkQueueWaitIdle(graphicsQueue);
     
     vkFreeCommandBuffers(device, commandPool, 1, &commandBuffer);
+}
+
+uint32_t VulkanContext::findMemoryType(uint32_t typeFilter, VkMemoryPropertyFlags properties) {
+    VkPhysicalDeviceMemoryProperties memProperties;
+    vkGetPhysicalDeviceMemoryProperties(physicalDevice, &memProperties);
+    
+    for (uint32_t i = 0; i < memProperties.memoryTypeCount; i++) {
+        if ((typeFilter & (1 << i)) && (memProperties.memoryTypes[i].propertyFlags & properties) == properties) {
+            return i;
+        }
+    }
+    
+    throw std::runtime_error("Failed to find suitable memory type");
+}
+
+void VulkanContext::setWindowModeCallback() {
+    glfwSetWindowUserPointer(window, this);
+    glfwSetFramebufferSizeCallback(window, windowResizeCallback);
+    
+    // Add key callback for fullscreen toggle (F11)
+    glfwSetKeyCallback(window, [](GLFWwindow* window, int key, int scancode, int action, int mods) {
+        if (key == GLFW_KEY_F11 && action == GLFW_PRESS) {
+            VulkanContext* context = static_cast<VulkanContext*>(glfwGetWindowUserPointer(window));
+            
+            if (glfwGetWindowMonitor(window) == nullptr) {
+                // Go to fullscreen
+                GLFWmonitor* monitor = glfwGetPrimaryMonitor();
+                const GLFWvidmode* mode = glfwGetVideoMode(monitor);
+                glfwSetWindowMonitor(window, monitor, 0, 0, mode->width, mode->height, mode->refreshRate);
+            } else {
+                // Go to windowed
+                glfwSetWindowMonitor(window, nullptr, 100, 100, 1280, 720, GLFW_DONT_CARE);
+            }
+        }
+    });
+}
+
+void VulkanContext::windowResizeCallback(GLFWwindow* window, int width, int height) {
+    VulkanContext* context = static_cast<VulkanContext*>(glfwGetWindowUserPointer(window));
+    if (context) {
+        context->handleWindowResize(width, height);
+    }
+}
+
+void VulkanContext::handleWindowResize(int width, int height) {
+    if (width == 0 || height == 0) {
+        return; // Window is minimized
+    }
+    
+    vkDeviceWaitIdle(device);
+    createSwapchain(); // This will recreate the swapchain with the new size
+    createFramebuffers(); // Recreate framebuffers for the new swapchain
 }
 
 } // namespace Kanae 

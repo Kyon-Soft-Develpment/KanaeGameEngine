@@ -1,0 +1,10 @@
+^C:\USERS\NEODA\DOCUMENTS\KANAEGAMEENGINE\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\C6E250DCF269C416BF57076F5AC53367\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/neoda/Documents/KanaeGameEngine/build/_deps/imgui-subbuild -BC:/Users/neoda/Documents/KanaeGameEngine/build/_deps/imgui-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/neoda/Documents/KanaeGameEngine/build/_deps/imgui-subbuild/imgui-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

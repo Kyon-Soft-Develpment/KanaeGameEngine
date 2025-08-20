@@ -1,0 +1,75 @@
+@echo off
+color 0B
+echo.
+echo.
+echo    _  __     _    _   _    _    _____
+echo   ^| ^|/ /    / \  ^| \ ^| ^|  / \  ^| ____^|
+echo   ^| ' /    / _ \ ^|  \^| ^| / _ \ ^|  _^|  
+echo   ^| . \   / ___ \^| ^|\  ^|/ ___ \^| ^|___ 
+echo   ^|_^|\_\ /_/   \_\_^| \_/_/   \_\____^|
+echo.
+echo                    Kyon Soft Kanae Engine --Chaos Ver 0.5
+echo                  Kyon Soft and Kanae Engine property of Maxim Lamas 
+echo.
+echo ================================================================================
+echo                         Building Kanae Engine for Windows...
+echo ================================================================================
+echo.
+
+REM Ask user confirmation before continuing
+set /p continue="Do you want to continue with the build? (y/N): "
+if /i not "%continue%"=="y" if /i not "%continue%"=="yes" (
+    echo Build cancelled by user.
+    pause
+    exit /b 0
+)
+
+echo Continuing with build...
+
+REM Clean and create build directory
+if exist build (
+    echo Cleaning old build directory...
+    rmdir /s /q build
+)
+echo Creating build directory...
+mkdir build
+
+cd build
+
+REM Configure with CMake (using Visual Studio generator)
+echo Configuring project...
+"C:\Program Files\CMake\bin\cmake.exe" .. -G "Visual Studio 17 2022" -A x64 -DKANAE_BUILD_EXAMPLES=ON
+
+if %ERRORLEVEL% neq 0 (
+    echo CMake configuration failed!
+    pause
+    exit /b 1
+)
+
+REM Build the project
+echo Building project...
+"C:\Program Files\CMake\bin\cmake.exe" --build . --config Release
+
+if %ERRORLEVEL% neq 0 (
+    echo Build failed!
+    pause
+    exit /b 1
+)
+
+echo.
+echo ================================================================================
+echo                            BUILD COMPLETED SUCCESSFULLY!
+echo ================================================================================
+echo.
+echo                               ___  _  __
+echo                              / _ \^| ^|/ /
+echo                             ^| ^| ^| ^| ' / 
+echo                             ^| ^|_^| ^| . \ 
+echo                              \___/^|_^|\_\
+echo.
+echo                    Executable location: build\Release\KanaeLauncher.exe
+echo                           Ready to launch Kanae engine!
+echo.
+echo ================================================================================
+echo.
+pause

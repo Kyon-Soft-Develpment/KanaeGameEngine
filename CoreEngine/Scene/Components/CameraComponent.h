@@ -21,8 +21,8 @@ public:
     void render() override;
 
     void setFOV(float fov) { fieldOfView = fov; updateProjection(); }
-    void setNearPlane(float near) { nearPlane = near; updateProjection(); }
-    void setFarPlane(float far) { farPlane = far; updateProjection(); }
+    void setNearPlane(float nearValue) { nearPlane = nearValue; updateProjection(); }
+    void setFarPlane(float farValue) { farPlane = farValue; updateProjection(); }
     void setAspectRatio(float ratio) { aspectRatio = ratio; updateProjection(); }
     void setOrthographicSize(float size) { m_orthographicSize = size; updateProjection(); }
     void setProjectionType(ProjectionType type) { m_projectionType = type; updateProjection(); }

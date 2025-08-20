@@ -28,10 +28,47 @@ EditorUI::~EditorUI() {
 
 void EditorUI::Initialize(std::shared_ptr<VulkanContext> vulkanContext) {
     m_vulkanContext = vulkanContext;
-    // Additional initialization if needed
+    
+    // Initialize ImGui
+    IMGUI_CHECKVERSION();
+    ImGui::CreateContext();
+    ImGuiIO& io = ImGui::GetIO();
+    io.ConfigFlags |= ImGuiConfigFlags_NavEnableKeyboard;
+    
+    // Setup ImGui style
+    ImGui::StyleColorsDark();
+    
+    // Initialize ImGui backends
+    ImGui_ImplGlfw_InitForVulkan(vulkanContext->getWindow(), true);
+    
+    ImGui_ImplVulkan_InitInfo init_info = {};
+    init_info.Instance = vulkanContext->getInstance();
+    init_info.PhysicalDevice = vulkanContext->getPhysicalDevice();
+    init_info.Device = vulkanContext->getDevice();
+    init_info.QueueFamily = vulkanContext->getGraphicsQueueFamily();
+    init_info.Queue = vulkanContext->getGraphicsQueue();
+    init_info.PipelineCache = VK_NULL_HANDLE;
+    init_info.DescriptorPool = vulkanContext->getDescriptorPool();
+    init_info.Allocator = nullptr;
+    init_info.MinImageCount = 2;
+    init_info.ImageCount = vulkanContext->getSwapchainImageCount();
+    init_info.CheckVkResultFn = nullptr;
+    
+    ImGui_ImplVulkan_Init(&init_info, vulkanContext->getRenderPass());
+    
+    // Upload ImGui fonts
+    VkCommandBuffer command_buffer = vulkanContext->beginSingleTimeCommands();
+    ImGui_ImplVulkan_CreateFontsTexture(command_buffer);
+    vulkanContext->endSingleTimeCommands(command_buffer);
+    ImGui_ImplVulkan_DestroyFontUploadObjects();
 }
 
 void EditorUI::Render(Scene& scene) {
+    // Start the Dear ImGui frame
+    ImGui_ImplVulkan_NewFrame();
+    ImGui_ImplGlfw_NewFrame();
+    ImGui::NewFrame();
+    
     if (m_showMenuBar) {
         renderMenuBar(scene);
     }
@@ -50,10 +87,23 @@ void EditorUI::Render(Scene& scene) {
     
     // Additional editor windows
     renderEntityCreationDialog();
+    
+    // Render ImGui
+    ImGui::Render();
+    ImDrawData* draw_data = ImGui::GetDrawData();
+    const bool is_minimized = (draw_data->DisplaySize.x <= 0.0f || draw_data->DisplaySize.y <= 0.0f);
+    if (!is_minimized) {
+        ImGui_ImplVulkan_RenderDrawData(draw_data, m_vulkanContext->getCurrentCommandBuffer());
+    }
+    
+    // Note: Multi-viewport features not available in this ImGui version
 }
 
 void EditorUI::Cleanup() {
-    // Cleanup editor resources
+    // Cleanup ImGui
+    ImGui_ImplVulkan_Shutdown();
+    ImGui_ImplGlfw_Shutdown();
+    ImGui::DestroyContext();
 }
 
 void EditorUI::renderMenuBar(Scene& scene) {
@@ -278,7 +328,7 @@ void EditorUI::renderViewport(Scene& scene) {
         // TODO: Render 3D scene to a texture and display it here
         // For now, just show a placeholder
         ImGui::Text("3D Viewport (%dx%d)", m_viewportWidth, m_viewportHeight);
-        ImGui::Text("TODO: Implement 3D rendering");
+        ImGui::Text("Missing shader : KYON ARS");
         
         // Handle viewport input
         if (ImGui::IsWindowHovered()) {

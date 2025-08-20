@@ -5,9 +5,18 @@ project(KanaeGameEngine)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# Disable C++98 compatibility warnings
+# Compiler-specific options
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang" OR CMAKE_CXX_COMPILER_ID MATCHES "GNU")
     add_compile_options(-Wno-c++98-compat -Wno-c++98-compat-pedantic -Wno-poison-system-directories)
+elseif(MSVC)
+    # Windows-specific MSVC flags
+    add_compile_options(/W3)
+    add_compile_definitions(
+        WIN32_LEAN_AND_MEAN
+        NOMINMAX
+        _CRT_SECURE_NO_WARNINGS
+        VK_USE_PLATFORM_WIN32_KHR
+    )
 endif()
 
 # Options
@@ -28,6 +37,8 @@ set(JSON_Install OFF CACHE INTERNAL "")
 FetchContent_MakeAvailable(json)
 
 # Find Vulkan first
+set(VULKAN_SDK "C:/VulkanSDK/1.4.321.1")
+set(ENV{VULKAN_SDK} "C:/VulkanSDK/1.4.321.1")
 find_package(Vulkan REQUIRED)
 
 # GLFW for window management with Vulkan support
@@ -48,7 +59,7 @@ FetchContent_MakeAvailable(glfw)
 FetchContent_Declare(
     glm
     GIT_REPOSITORY https://github.com/g-truc/glm.git
-    GIT_TAG 0.9.9.8
+    GIT_TAG 1.0.1
 )
 FetchContent_MakeAvailable(glm)
 
@@ -90,16 +101,41 @@ target_link_libraries(imgui_impl PUBLIC
 )
 
 # Create Native File Dialog library
-add_library(nfd STATIC
-    ${nativefiledialog_SOURCE_DIR}/src/nfd_common.c
-    ${nativefiledialog_SOURCE_DIR}/src/nfd_cocoa.m
-)
-target_include_directories(nfd PUBLIC
-    ${nativefiledialog_SOURCE_DIR}/src/include
-)
-target_link_libraries(nfd PRIVATE
-    "-framework AppKit"
-)
+if(WIN32)
+    add_library(nfd STATIC
+        ${nativefiledialog_SOURCE_DIR}/src/nfd_common.c
+        ${nativefiledialog_SOURCE_DIR}/src/nfd_win.cpp
+    )
+    target_include_directories(nfd PUBLIC
+        ${nativefiledialog_SOURCE_DIR}/src/include
+    )
+    target_link_libraries(nfd PRIVATE
+        ole32 oleaut32 uuid shell32
+    )
+elseif(APPLE)
+    add_library(nfd STATIC
+        ${nativefiledialog_SOURCE_DIR}/src/nfd_common.c
+        ${nativefiledialog_SOURCE_DIR}/src/nfd_cocoa.m
+    )
+    target_include_directories(nfd PUBLIC
+        ${nativefiledialog_SOURCE_DIR}/src/include
+    )
+    target_link_libraries(nfd PRIVATE
+        "-framework AppKit"
+    )
+elseif(UNIX)
+    add_library(nfd STATIC
+        ${nativefiledialog_SOURCE_DIR}/src/nfd_common.c
+        ${nativefiledialog_SOURCE_DIR}/src/nfd_gtk.c
+    )
+    target_include_directories(nfd PUBLIC
+        ${nativefiledialog_SOURCE_DIR}/src/include
+    )
+    find_package(PkgConfig REQUIRED)
+    pkg_check_modules(GTK3 REQUIRED gtk+-3.0)
+    target_include_directories(nfd PRIVATE ${GTK3_INCLUDE_DIRS})
+    target_link_libraries(nfd PRIVATE ${GTK3_LIBRARIES})
+endif()
 
 # Create engine library
 add_library(KanaeEngine STATIC
@@ -108,6 +144,10 @@ add_library(KanaeEngine STATIC
     CoreEngine/Graphics/Material.cpp
     CoreEngine/Graphics/VulkanMesh.cpp
     CoreEngine/Graphics/PrimitiveMeshGenerator.cpp
+    CoreEngine/Graphics/CubeMap.cpp
+    CoreEngine/Engine.cpp
+    CoreEngine/Renderer/VulkanRenderer.cpp
+    CoreEngine/Resource/VulkanResourceManager.cpp
     CoreEngine/Launcher/Launcher.cpp
     CoreEngine/Scene/Scene.cpp
     CoreEngine/Scene/Entity.cpp
@@ -115,11 +155,15 @@ add_library(KanaeEngine STATIC
     CoreEngine/Scene/Components/MeshComponent.cpp
     CoreEngine/Scene/Components/CameraComponent.cpp
     CoreEngine/Scene/Components/LightComponent.cpp
+    CoreEngine/Scene/Components/ReflectionProbeComponent.cpp
     CoreEngine/UI/EditorUI.cpp
 )
 target_include_directories(KanaeEngine PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}
     ${glm_SOURCE_DIR}
+)
+target_compile_definitions(KanaeEngine PUBLIC
+    GLM_ENABLE_EXPERIMENTAL
 )
 target_link_libraries(KanaeEngine PUBLIC
     glfw
@@ -130,9 +174,13 @@ target_link_libraries(KanaeEngine PUBLIC
     glm
 )
 
+# Copy icon file to build directory
+configure_file(${CMAKE_SOURCE_DIR}/Logos/kanae_new.ico ${CMAKE_BINARY_DIR}/kanae.ICO COPYONLY)
+
 # Create launcher executable
 add_executable(KanaeLauncher
     CoreEngine/Launcher/main.cpp
+    KanaeLauncher.rc
 )
 target_link_libraries(KanaeLauncher PRIVATE
     KanaeEngine

@@ -2,9 +2,26 @@
 
 #include "../Graphics/VulkanContext.h"
 #include <GLFW/glfw3.h>
+#include <imgui.h>
 #include <string>
 #include <vector>
 #include <nlohmann/json.hpp>
+
+// Forward declaration to avoid circular include
+namespace Kanae {
+    class Engine;
+}
+
+enum class ProjectFeature {
+    Rendering3D,
+    Physics,
+    Audio,
+    Networking,
+    VR,
+    AR,
+    Scripting,
+    Animation
+};
 
 struct Project {
     std::string name;
@@ -12,6 +29,8 @@ struct Project {
     std::string description;
     std::string created_date;
     std::string last_modified;
+    std::vector<ProjectFeature> features;
+    std::string engine_version;
 };
 
 class Launcher {
@@ -40,6 +59,18 @@ private:
     void renderProjectList();
     void renderProjectDetails();
     void renderNewProjectDialog();
+    void renderProjectCard(const Project& project, int index);
+    bool selectProjectLocation(std::string& selectedPath);
+    std::string featureToString(ProjectFeature feature);
+    void launchEditor(const Project& project);
+    void transitionToEngine(const Project& project);
+    
+    // Responsive UI helpers
+    float getScaleFactor() const;
+    ImVec2 getResponsiveSize(float baseWidth, float baseHeight) const;
+    float getResponsiveSpacing() const;
+    ImVec2 getResponsiveCardSize() const;
+    int getOptimalColumns(const ImVec2& cardSize, float spacing) const;
 
     GLFWwindow* m_window;
     Kanae::VulkanContext m_vulkanContext;
@@ -47,4 +78,6 @@ private:
     bool m_showNewProjectDialog;
     Project m_newProject;
     int m_selectedProject;
+    std::string m_projectsBasePath;
+    bool m_selectedFeatures[8];
 }; 
