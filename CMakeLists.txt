@@ -26,15 +26,24 @@ option(KANAE_BUILD_EXAMPLES "Build example projects" OFF)
 # Dependencies
 include(FetchContent)
 
+# Set timeout and retry for FetchContent operations
+set(FETCHCONTENT_QUIET OFF)
+set(FETCHCONTENT_UPDATES_DISCONNECTED ON)
+
 # JSON for Modern C++
-FetchContent_Declare(
-    json
-    GIT_REPOSITORY https://github.com/nlohmann/json.git
-    GIT_TAG v3.11.3
-)
-set(JSON_BuildTests OFF CACHE INTERNAL "")
-set(JSON_Install OFF CACHE INTERNAL "")
-FetchContent_MakeAvailable(json)
+find_package(nlohmann_json QUIET)
+if(NOT nlohmann_json_FOUND)
+    FetchContent_Declare(
+        json
+        GIT_REPOSITORY https://github.com/nlohmann/json.git
+        GIT_TAG v3.11.3
+        TIMEOUT 30
+        GIT_SHALLOW TRUE
+    )
+    set(JSON_BuildTests OFF CACHE INTERNAL "")
+    set(JSON_Install OFF CACHE INTERNAL "")
+    FetchContent_MakeAvailable(json)
+endif()
 
 # Find Vulkan first
 set(VULKAN_SDK "C:/VulkanSDK/1.4.321.1")
@@ -46,6 +55,8 @@ FetchContent_Declare(
     glfw
     GIT_REPOSITORY https://github.com/glfw/glfw.git
     GIT_TAG 3.4
+    TIMEOUT 30
+    GIT_SHALLOW TRUE
 )
 
 # Configure GLFW build options
@@ -60,6 +71,8 @@ FetchContent_Declare(
     glm
     GIT_REPOSITORY https://github.com/g-truc/glm.git
     GIT_TAG 1.0.1
+    TIMEOUT 30
+    GIT_SHALLOW TRUE
 )
 FetchContent_MakeAvailable(glm)
 
@@ -68,6 +81,8 @@ FetchContent_Declare(
     imgui
     GIT_REPOSITORY https://github.com/ocornut/imgui.git
     GIT_TAG v1.89.9
+    TIMEOUT 30
+    GIT_SHALLOW TRUE
 )
 FetchContent_MakeAvailable(imgui)
 
@@ -76,6 +91,8 @@ FetchContent_Declare(
     nativefiledialog
     GIT_REPOSITORY https://github.com/mlabbe/nativefiledialog.git
     GIT_TAG master
+    TIMEOUT 30
+    GIT_SHALLOW TRUE
 )
 FetchContent_MakeAvailable(nativefiledialog)
 
@@ -154,8 +171,10 @@ add_library(KanaeEngine STATIC
     CoreEngine/Scene/Components/Transform.cpp
     CoreEngine/Scene/Components/MeshComponent.cpp
     CoreEngine/Scene/Components/CameraComponent.cpp
+    CoreEngine/Scene/Components/CameraController.cpp
     CoreEngine/Scene/Components/LightComponent.cpp
     CoreEngine/Scene/Components/ReflectionProbeComponent.cpp
+    CoreEngine/Input/Input.cpp
     CoreEngine/UI/EditorUI.cpp
 )
 target_include_directories(KanaeEngine PUBLIC
@@ -176,6 +195,10 @@ target_link_libraries(KanaeEngine PUBLIC
 
 # Copy icon file to build directory
 configure_file(${CMAKE_SOURCE_DIR}/Logos/kanae_new.ico ${CMAKE_BINARY_DIR}/kanae.ICO COPYONLY)
+
+# Copy shaders to build directory
+file(COPY ${CMAKE_SOURCE_DIR}/shaders DESTINATION ${CMAKE_BINARY_DIR}/Release)
+file(COPY ${CMAKE_SOURCE_DIR}/shaders DESTINATION ${CMAKE_BINARY_DIR}/Debug)
 
 # Create launcher executable
 add_executable(KanaeLauncher

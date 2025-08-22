@@ -5,6 +5,7 @@
 #include <algorithm>
 #include <stdexcept>
 #include <cstring>
+#include <array>
 
 namespace Kanae {
 
@@ -264,11 +265,9 @@ void VulkanContext::cleanup() {
     
     cleanupSwapchain();
     
-    for (size_t i = 0; i < renderFinishedSemaphores.size(); i++) {
+    for (size_t i = 0; i < MAX_FRAMES_IN_FLIGHT; i++) {
         vkDestroySemaphore(device, renderFinishedSemaphores[i], nullptr);
         vkDestroySemaphore(device, imageAvailableSemaphores[i], nullptr);
-    }
-    for (size_t i = 0; i < inFlightFences.size(); i++) {
         vkDestroyFence(device, inFlightFences[i], nullptr);
     }
     
@@ -305,6 +304,7 @@ bool VulkanContext::beginFrame() {
         imageAvailableSemaphores[currentFrame], VK_NULL_HANDLE, &imageIndex);
 
     if (result == VK_ERROR_OUT_OF_DATE_KHR) {
+        vkDeviceWaitIdle(device);
         createSwapchain();
         return false;
     } else if (result != VK_SUCCESS && result != VK_SUBOPTIMAL_KHR) {
@@ -341,7 +341,7 @@ void VulkanContext::beginRenderPass() {
     renderPassInfo.renderArea.offset = {0, 0};
     renderPassInfo.renderArea.extent = swapchainExtent;
 
-    VkClearValue clearColor = {{{0.0f, 0.0f, 0.0f, 1.0f}}};
+    VkClearValue clearColor = {{{0.2f, 0.2f, 0.8f, 1.0f}}};
     renderPassInfo.clearValueCount = 1;
     renderPassInfo.pClearValues = &clearColor;
 
@@ -369,7 +369,7 @@ void VulkanContext::endFrame() {
     submitInfo.commandBufferCount = 1;
     submitInfo.pCommandBuffers = &commandBuffers[currentFrame];
 
-    VkSemaphore signalSemaphores[] = {renderFinishedSemaphores[imageIndex]};
+    VkSemaphore signalSemaphores[] = {renderFinishedSemaphores[currentFrame]};
     submitInfo.signalSemaphoreCount = 1;
     submitInfo.pSignalSemaphores = signalSemaphores;
 
@@ -391,6 +391,7 @@ void VulkanContext::endFrame() {
     VkResult result = vkQueuePresentKHR(presentQueue, &presentInfo);
 
     if (result == VK_ERROR_OUT_OF_DATE_KHR || result == VK_SUBOPTIMAL_KHR) {
+        vkDeviceWaitIdle(device);
         createSwapchain();
     } else if (result != VK_SUCCESS) {
         throw std::runtime_error("Failed to present swap chain image!");
@@ -402,6 +403,7 @@ void VulkanContext::endFrame() {
 void VulkanContext::createSwapchain() {
     // Clean up old swapchain first
     if (swapchain != VK_NULL_HANDLE) {
+        vkDestroyRenderPass(device, renderPass, nullptr);
         cleanupSwapchain();
     }
 
@@ -493,6 +495,8 @@ void VulkanContext::createSwapchain() {
     swapchainExtent = extent;
 
     createImageViews();
+    createRenderPass();
+    createFramebuffers();
 }
 
 void VulkanContext::createImageViews() {
@@ -594,7 +598,7 @@ void VulkanContext::createCommandPool() {
 }
 
 void VulkanContext::createCommandBuffers() {
-    commandBuffers.resize(swapchainImages.size());
+    commandBuffers.resize(MAX_FRAMES_IN_FLIGHT);
 
     VkCommandBufferAllocateInfo allocInfo{};
     allocInfo.sType = VK_STRUCTURE_TYPE_COMMAND_BUFFER_ALLOCATE_INFO;
@@ -610,8 +614,8 @@ void VulkanContext::createCommandBuffers() {
 void VulkanContext::createSyncObjects() {
     size_t imageCount = swapchainImages.size();
     
-    imageAvailableSemaphores.resize(imageCount);
-    renderFinishedSemaphores.resize(imageCount);
+    imageAvailableSemaphores.resize(MAX_FRAMES_IN_FLIGHT);
+    renderFinishedSemaphores.resize(MAX_FRAMES_IN_FLIGHT);
     inFlightFences.resize(MAX_FRAMES_IN_FLIGHT);
     imagesInFlight.resize(imageCount, VK_NULL_HANDLE);
 
@@ -622,17 +626,11 @@ void VulkanContext::createSyncObjects() {
     fenceInfo.sType = VK_STRUCTURE_TYPE_FENCE_CREATE_INFO;
     fenceInfo.flags = VK_FENCE_CREATE_SIGNALED_BIT;
 
-    // Create semaphores per swapchain image
-    for (size_t i = 0; i < imageCount; i++) {
-        if (vkCreateSemaphore(device, &semaphoreInfo, nullptr, &imageAvailableSemaphores[i]) != VK_SUCCESS ||
-            vkCreateSemaphore(device, &semaphoreInfo, nullptr, &renderFinishedSemaphores[i]) != VK_SUCCESS) {
-            throw std::runtime_error("Failed to create synchronization objects for a swapchain image!");
-        }
-    }
-
-    // Create fences per frame in flight
+    // Create semaphores and fences per frame in flight
     for (size_t i = 0; i < MAX_FRAMES_IN_FLIGHT; i++) {
-        if (vkCreateFence(device, &fenceInfo, nullptr, &inFlightFences[i]) != VK_SUCCESS) {
+        if (vkCreateSemaphore(device, &semaphoreInfo, nullptr, &imageAvailableSemaphores[i]) != VK_SUCCESS ||
+            vkCreateSemaphore(device, &semaphoreInfo, nullptr, &renderFinishedSemaphores[i]) != VK_SUCCESS ||
+            vkCreateFence(device, &fenceInfo, nullptr, &inFlightFences[i]) != VK_SUCCESS) {
             throw std::runtime_error("Failed to create synchronization objects for a frame!");
         }
     }
@@ -654,14 +652,16 @@ void VulkanContext::cleanupSwapchain() {
 }
 
 void VulkanContext::createDescriptorPool() {
-    VkDescriptorPoolSize poolSize{};
-    poolSize.type = VK_DESCRIPTOR_TYPE_COMBINED_IMAGE_SAMPLER;
-    poolSize.descriptorCount = 1000;
+    std::array<VkDescriptorPoolSize, 2> poolSizes{};
+    poolSizes[0].type = VK_DESCRIPTOR_TYPE_UNIFORM_BUFFER;
+    poolSizes[0].descriptorCount = 1000;
+    poolSizes[1].type = VK_DESCRIPTOR_TYPE_COMBINED_IMAGE_SAMPLER;
+    poolSizes[1].descriptorCount = 1000;
 
     VkDescriptorPoolCreateInfo poolInfo{};
     poolInfo.sType = VK_STRUCTURE_TYPE_DESCRIPTOR_POOL_CREATE_INFO;
-    poolInfo.poolSizeCount = 1;
-    poolInfo.pPoolSizes = &poolSize;
+    poolInfo.poolSizeCount = static_cast<uint32_t>(poolSizes.size());
+    poolInfo.pPoolSizes = poolSizes.data();
     poolInfo.maxSets = 1000;
     poolInfo.flags = VK_DESCRIPTOR_POOL_CREATE_FREE_DESCRIPTOR_SET_BIT;
 
@@ -720,22 +720,8 @@ void VulkanContext::setWindowModeCallback() {
     glfwSetWindowUserPointer(window, this);
     glfwSetFramebufferSizeCallback(window, windowResizeCallback);
     
-    // Add key callback for fullscreen toggle (F11)
-    glfwSetKeyCallback(window, [](GLFWwindow* window, int key, int scancode, int action, int mods) {
-        if (key == GLFW_KEY_F11 && action == GLFW_PRESS) {
-            VulkanContext* context = static_cast<VulkanContext*>(glfwGetWindowUserPointer(window));
-            
-            if (glfwGetWindowMonitor(window) == nullptr) {
-                // Go to fullscreen
-                GLFWmonitor* monitor = glfwGetPrimaryMonitor();
-                const GLFWvidmode* mode = glfwGetVideoMode(monitor);
-                glfwSetWindowMonitor(window, monitor, 0, 0, mode->width, mode->height, mode->refreshRate);
-            } else {
-                // Go to windowed
-                glfwSetWindowMonitor(window, nullptr, 100, 100, 1280, 720, GLFW_DONT_CARE);
-            }
-        }
-    });
+    // Note: Key callbacks are now handled by the Input system
+    // F11 fullscreen toggle is moved to Input::keyCallback
 }
 
 void VulkanContext::windowResizeCallback(GLFWwindow* window, int width, int height) {
@@ -754,5 +740,6 @@ void VulkanContext::handleWindowResize(int width, int height) {
     createSwapchain(); // This will recreate the swapchain with the new size
     createFramebuffers(); // Recreate framebuffers for the new swapchain
 }
+
 
 } // namespace Kanae 

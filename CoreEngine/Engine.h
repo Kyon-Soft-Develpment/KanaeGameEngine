@@ -32,6 +32,8 @@ private:
     std::shared_ptr<Renderer> renderer;
     std::shared_ptr<EditorUI> editorUI;
     std::shared_ptr<ResourceManager> resourceManager;
+    
+    void setupDefaultScene();
 };
 
 } // namespace Kanae 

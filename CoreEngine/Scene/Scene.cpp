@@ -1,5 +1,7 @@
 #include "Scene.h"
 #include "Entity.h"
+#include "Components/LightComponent.h"
+#include "Components/ReflectionProbeComponent.h"
 #include <algorithm>
 #include <fstream>
 #include <nlohmann/json.hpp>
@@ -195,7 +197,14 @@ void Scene::bakeGlobalIllumination() {
 
 std::vector<LightComponent*> Scene::getLights() const {
     std::vector<LightComponent*> lights;
-    // TODO: Implement when LightComponent is available
+    for (const auto& entity : entities) {
+        if (entity && entity->isActive()) {
+            auto lightComp = entity->getComponent<LightComponent>();
+            if (lightComp) {
+                lights.push_back(lightComp);
+            }
+        }
+    }
     return lights;
 }
 
@@ -207,6 +216,10 @@ std::vector<ReflectionProbeComponent*> Scene::getReflectionProbes() const {
 
 CameraComponent* Scene::getActiveCamera() const {
     return m_activeCamera;
+}
+
+void Scene::setActiveCamera(CameraComponent* camera) {
+    m_activeCamera = camera;
 }
 
 void Scene::updateEntityName(Entity* entity, const std::string& oldName, const std::string& newName) {

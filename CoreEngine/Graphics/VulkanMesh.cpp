@@ -2,6 +2,7 @@
 #include <cstring>
 #include <algorithm>
 #include <stdexcept>
+#include <iostream>
 
 namespace Kanae {
 
@@ -162,18 +163,28 @@ void VulkanMesh::Bind(VkCommandBuffer commandBuffer) {
         VkBuffer vertexBuffers[] = {vertexBuffer};
         VkDeviceSize offsets[] = {0};
         vkCmdBindVertexBuffers(commandBuffer, 0, 1, vertexBuffers, offsets);
+        std::cout << "Bound vertex buffer with " << vertexCount << " vertices" << std::endl;
+    } else {
+        std::cout << "WARNING: vertexBuffer is VK_NULL_HANDLE!" << std::endl;
     }
     
     if (indexBuffer != VK_NULL_HANDLE) {
         vkCmdBindIndexBuffer(commandBuffer, indexBuffer, 0, VK_INDEX_TYPE_UINT32);
+        std::cout << "Bound index buffer with " << indexCount << " indices" << std::endl;
+    } else {
+        std::cout << "WARNING: indexBuffer is VK_NULL_HANDLE!" << std::endl;
     }
 }
 
 void VulkanMesh::Draw(VkCommandBuffer commandBuffer) {
     if (indexCount > 0) {
+        std::cout << "Drawing indexed: " << indexCount << " indices" << std::endl;
         vkCmdDrawIndexed(commandBuffer, static_cast<uint32_t>(indexCount), 1, 0, 0, 0);
     } else if (vertexCount > 0) {
+        std::cout << "Drawing vertices: " << vertexCount << " vertices" << std::endl;
         vkCmdDraw(commandBuffer, static_cast<uint32_t>(vertexCount), 1, 0, 0);
+    } else {
+        std::cout << "WARNING: No vertices or indices to draw!" << std::endl;
     }
 }
 

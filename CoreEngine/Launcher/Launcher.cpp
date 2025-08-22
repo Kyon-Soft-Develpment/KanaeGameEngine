@@ -290,9 +290,9 @@ void Launcher::renderProjectList() {
     
     // Header with responsive font scaling
     ImGui::SetWindowFontScale(std::max(1.0f, scale));
-    ImGui::Text("Kanae Game Engine");
+    ImGui::Text("Kanae Engine");
     ImGui::SameLine();
-    ImGui::TextColored(ImVec4(0.5f, 0.5f, 0.5f, 1.0f), "v0.2.0");
+    ImGui::TextColored(ImVec4(0.5f, 0.5f, 0.5f, 1.0f), "v0.5.0");
     ImGui::SetWindowFontScale(1.0f);
     
     ImGui::Separator();

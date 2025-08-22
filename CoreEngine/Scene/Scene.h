@@ -47,6 +47,7 @@ public:
     std::vector<LightComponent*> getLights() const;
     std::vector<ReflectionProbeComponent*> getReflectionProbes() const;
     CameraComponent* getActiveCamera() const;
+    void setActiveCamera(CameraComponent* camera);
     
     const std::string& getName() const { return m_name; }
     void setName(const std::string& name) { m_name = name; }

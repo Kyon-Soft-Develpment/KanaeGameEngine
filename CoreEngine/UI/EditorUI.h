@@ -13,6 +13,7 @@ class Entity;
 class Transform;
 class MeshComponent;
 class CameraComponent;
+class CameraController;
 class LightComponent;
 
 enum class PrimitiveType {
@@ -38,11 +39,13 @@ private:
     void renderEntityNode(Entity& entity);
     void renderPropertiesPanel();
     void renderViewport(Scene& scene);
+    void renderSettingsWindow(Scene& scene);
     
     // Component rendering
     void renderTransformComponent(Transform& transform);
     void renderMeshComponent(MeshComponent& meshComp);
     void renderCameraComponent(CameraComponent& cameraComp);
+    void renderCameraController(CameraController& cameraController);
     void renderLightComponent(LightComponent& lightComp);
     
     // Dialog rendering
@@ -74,6 +77,7 @@ private:
     bool m_showProperties = true;
     bool m_showViewport = true;
     bool m_showMenuBar = true;
+    bool m_showSettings = false;
     
     // Viewport state
     uint32_t m_viewportWidth = 1280;

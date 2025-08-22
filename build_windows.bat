@@ -26,15 +26,19 @@ if /i not "%continue%"=="y" if /i not "%continue%"=="yes" (
 
 echo Continuing with build...
 
-REM Clean and create build directory
-if exist build (
-    echo Cleaning old build directory...
-    rmdir /s /q build
-)
-echo Creating build directory...
-mkdir build
+REM Kill any lingering processes
+taskkill /f /im git.exe >nul 2>&1
+taskkill /f /im cmake.exe >nul 2>&1
+taskkill /f /im msbuild.exe >nul 2>&1
 
-cd build
+REM Create unique build directory with timestamp
+set BUILD_DIR=build_%date:~10,4%%date:~4,2%%date:~7,2%_%time:~0,2%%time:~3,2%%time:~6,2%
+set BUILD_DIR=%BUILD_DIR: =0%
+
+echo Creating build directory: %BUILD_DIR%
+mkdir %BUILD_DIR%
+
+cd %BUILD_DIR%
 
 REM Configure with CMake (using Visual Studio generator)
 echo Configuring project...
@@ -67,7 +71,7 @@ echo                             ^| ^| ^| ^| ' /
 echo                             ^| ^|_^| ^| . \ 
 echo                              \___/^|_^|\_\
 echo.
-echo                    Executable location: build\Release\KanaeLauncher.exe
+echo                    Executable location: %BUILD_DIR%\Release\KanaeLauncher.exe
 echo                           Ready to launch Kanae engine!
 echo.
 echo ================================================================================

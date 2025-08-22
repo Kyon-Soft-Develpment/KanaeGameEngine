@@ -4,12 +4,14 @@
 #include "../Scene/Components/Transform.h"
 #include "../Scene/Components/MeshComponent.h"
 #include "../Scene/Components/CameraComponent.h"
+#include "../Scene/Components/CameraController.h"
 #include "../Scene/Components/LightComponent.h"
 #include "../Graphics/PrimitiveMeshGenerator.h"
 #include <imgui.h>
 #include <imgui_impl_glfw.h>
 #include <imgui_impl_vulkan.h>
 #include <glm/gtc/type_ptr.hpp>
+#include <stdexcept>
 
 namespace Kanae {
 
@@ -27,7 +29,20 @@ EditorUI::~EditorUI() {
 }
 
 void EditorUI::Initialize(std::shared_ptr<VulkanContext> vulkanContext) {
+    if (!vulkanContext) {
+        throw std::runtime_error("VulkanContext cannot be null");
+    }
+    
     m_vulkanContext = vulkanContext;
+    
+    // Validate Vulkan context is properly initialized
+    if (vulkanContext->getDevice() == VK_NULL_HANDLE ||
+        vulkanContext->getInstance() == VK_NULL_HANDLE ||
+        vulkanContext->getPhysicalDevice() == VK_NULL_HANDLE ||
+        vulkanContext->getRenderPass() == VK_NULL_HANDLE ||
+        vulkanContext->getDescriptorPool() == VK_NULL_HANDLE) {
+        throw std::runtime_error("VulkanContext is not properly initialized");
+    }
     
     // Initialize ImGui
     IMGUI_CHECKVERSION();
@@ -39,7 +54,9 @@ void EditorUI::Initialize(std::shared_ptr<VulkanContext> vulkanContext) {
     ImGui::StyleColorsDark();
     
     // Initialize ImGui backends
-    ImGui_ImplGlfw_InitForVulkan(vulkanContext->getWindow(), true);
+    if (!ImGui_ImplGlfw_InitForVulkan(vulkanContext->getWindow(), true)) {
+        throw std::runtime_error("Failed to initialize ImGui GLFW backend");
+    }
     
     ImGui_ImplVulkan_InitInfo init_info = {};
     init_info.Instance = vulkanContext->getInstance();
@@ -54,10 +71,16 @@ void EditorUI::Initialize(std::shared_ptr<VulkanContext> vulkanContext) {
     init_info.ImageCount = vulkanContext->getSwapchainImageCount();
     init_info.CheckVkResultFn = nullptr;
     
-    ImGui_ImplVulkan_Init(&init_info, vulkanContext->getRenderPass());
+    if (!ImGui_ImplVulkan_Init(&init_info, vulkanContext->getRenderPass())) {
+        throw std::runtime_error("Failed to initialize ImGui Vulkan backend");
+    }
     
     // Upload ImGui fonts
     VkCommandBuffer command_buffer = vulkanContext->beginSingleTimeCommands();
+    if (command_buffer == VK_NULL_HANDLE) {
+        throw std::runtime_error("Failed to create command buffer for font upload");
+    }
+    
     ImGui_ImplVulkan_CreateFontsTexture(command_buffer);
     vulkanContext->endSingleTimeCommands(command_buffer);
     ImGui_ImplVulkan_DestroyFontUploadObjects();
@@ -85,6 +108,10 @@ void EditorUI::Render(Scene& scene) {
         renderViewport(scene);
     }
     
+    if (m_showSettings) {
+        renderSettingsWindow(scene);
+    }
+    
     // Additional editor windows
     renderEntityCreationDialog();
     
@@ -92,8 +119,11 @@ void EditorUI::Render(Scene& scene) {
     ImGui::Render();
     ImDrawData* draw_data = ImGui::GetDrawData();
     const bool is_minimized = (draw_data->DisplaySize.x <= 0.0f || draw_data->DisplaySize.y <= 0.0f);
-    if (!is_minimized) {
-        ImGui_ImplVulkan_RenderDrawData(draw_data, m_vulkanContext->getCurrentCommandBuffer());
+    if (!is_minimized && m_vulkanContext) {
+        VkCommandBuffer commandBuffer = m_vulkanContext->getCurrentCommandBuffer();
+        if (commandBuffer != VK_NULL_HANDLE) {
+            ImGui_ImplVulkan_RenderDrawData(draw_data, commandBuffer);
+        }
     }
     
     // Note: Multi-viewport features not available in this ImGui version
@@ -177,6 +207,8 @@ void EditorUI::renderMenuBar(Scene& scene) {
             ImGui::MenuItem("Scene Hierarchy", nullptr, &m_showSceneHierarchy);
             ImGui::MenuItem("Properties", nullptr, &m_showProperties);
             ImGui::MenuItem("Viewport", nullptr, &m_showViewport);
+            ImGui::Separator();
+            ImGui::MenuItem("Settings", nullptr, &m_showSettings);
             ImGui::EndMenu();
         }
         
@@ -347,13 +379,13 @@ void EditorUI::renderTransformComponent(Transform& transform) {
             transform.setPosition(position);
         }
         
-        // Rotation (as Euler angles)
+ 
         glm::vec3 rotation = glm::degrees(transform.getEulerAngles());
         if (ImGui::DragFloat3("Rotation", glm::value_ptr(rotation), 1.0f)) {
             transform.setRotation(glm::radians(rotation));
         }
         
-        // Scale
+
         glm::vec3 scale = transform.getScale();
         if (ImGui::DragFloat3("Scale", glm::value_ptr(scale), 0.1f, 0.001f)) {
             transform.setScale(scale);
@@ -580,6 +612,60 @@ std::shared_ptr<Entity> EditorUI::createCamera(Scene& scene) {
     auto cameraComp = entity->addComponent<CameraComponent>();
     
     return entity;
+}
+
+void EditorUI::renderSettingsWindow(Scene& scene) {
+    ImGui::Begin("Settings", &m_showSettings);
+    
+    if (ImGui::CollapsingHeader("Camera Controls", ImGuiTreeNodeFlags_DefaultOpen)) {
+        // Find the active camera and its controller
+        auto activeCamera = scene.getActiveCamera();
+        if (activeCamera && activeCamera->getEntity()) {
+            auto cameraController = activeCamera->getEntity()->getComponent<CameraController>();
+            if (cameraController) {
+                renderCameraController(*cameraController);
+            } else {
+                ImGui::TextColored(ImVec4(1, 1, 0, 1), "No camera controller found");
+                if (ImGui::Button("Add Camera Controller")) {
+                    auto controller = activeCamera->getEntity()->addComponent<CameraController>();
+                    controller->setTargetCameraComponent(activeCamera);
+                }
+            }
+        } else {
+            ImGui::TextColored(ImVec4(1, 0, 0, 1), "No active camera found");
+        }
+    }
+    
+    ImGui::End();
+}
+
+void EditorUI::renderCameraController(CameraController& cameraController) {
+    ImGui::Text("Camera Movement Settings");
+    
+    float movementSpeed = cameraController.getMovementSpeed();
+    if (ImGui::SliderFloat("Movement Speed", &movementSpeed, 0.1f, 20.0f, "%.1f")) {
+        cameraController.setMovementSpeed(movementSpeed);
+    }
+    ImGui::SameLine();
+    if (ImGui::Button("Reset##MovementSpeed")) {
+        cameraController.setMovementSpeed(1.5f);
+    }
+    
+    float mouseSensitivity = cameraController.getMouseSensitivity();
+    if (ImGui::SliderFloat("Mouse Sensitivity", &mouseSensitivity, 0.01f, 1.0f, "%.3f")) {
+        cameraController.setMouseSensitivity(mouseSensitivity);
+    }
+    ImGui::SameLine();
+    if (ImGui::Button("Reset##MouseSensitivity")) {
+        cameraController.setMouseSensitivity(0.05f);
+    }
+    
+    ImGui::Separator();
+    ImGui::Text("Controls:");
+    ImGui::BulletText("WASD - Move camera");
+    ImGui::BulletText("Q/E - Move up/down");
+    ImGui::BulletText("Right mouse button - Enable mouse look");
+    ImGui::BulletText("ESC - Release mouse cursor");
 }
 
 } // namespace Kanae
